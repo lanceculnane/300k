@@ -7,6 +7,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 W="$ROOT/work"; mkdir -p "$W"/{clean,master,figs,reports}
 ln -sfn "$ROOT/scripts" "$W/scripts"
+ln -sfn "$ROOT/data/raw" "$W/raw"   # read-only inputs for the parse_* scripts (they write to clean/, never raw/)
 link_or_unzip () {  # $1 = source dir, $2 = target dir
   for f in "$1"/*; do
     b="$(basename "$f")"
