@@ -1,0 +1,1 @@
+for s in T000387; do mkdir -p $s; for c in $(cat first_mesh_codes.txt); do [ -s $s/$c.zip ] || curl -s -m 60 -o $s/$c.zip "https://www.e-stat.go.jp/gis/statmap-search/data?statsId=$s&code=$c&downloadType=2"; done; echo "$s done $(date +%T)" >> dl.log; done

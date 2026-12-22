@@ -10,6 +10,7 @@ Status: working data and figures for paper 1 (SocArXiv preprint in preparation).
 | Folder | What's in it |
 |---|---|
 | `data/processed/` | Analysis-ready tables. `MASTER_population_long.csv.gz` = one row per unit-year, all countries. `growth_windows_municipal.csv` = growth per municipality per window. Threshold, slope, distance and bucket tables behind every figure. |
+| `data/raw/` | Original downloads (large ISTAT archives split into parts; see `data/raw/README.md`). GHSL grids not included. |
 | `data/clean/` | Parsed per-source tables (Japan census 1980–2020 + 1 km mesh 2000–2020, Italy 1982–2025, Korea 2008–2025, Russia). |
 | `figures/paper1/` | Five main figures for paper 1. |
 | `figures/supplementary/` | Supporting figures. |
@@ -23,7 +24,7 @@ Status: working data and figures for paper 1 (SocArXiv preprint in preparation).
 - **Russia:** Rosstat census and estimates for all 174 cities over 100k (via Russian Wikipedia's compiled table), plus Wikidata census values for smaller towns.
 - Coordinates: Wikidata, ISTAT. Full links in `docs/SOURCES.md`.
 
-Raw downloads (~3.8 GB) are not included. Rebuilding from scratch requires re-downloading them to `raw/` (see `docs/SOURCES.md`).
+Original downloads are in `data/raw/` (~320 MB) except the GHSL grids (~3.3 GB, freely downloadable; see `docs/SOURCES.md`). The scripts expect them in a top-level `raw/` folder.
 
 ## Key definitions
 - **Growth** = compound annual growth rate between two dates. **Relative growth** = a unit's growth minus its country's population-weighted growth over the same window.
@@ -41,4 +42,4 @@ Data and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cod
 **Exception (share-alike):** the Russian 100k+ city table (`data/clean/russia_100k_cities_census_1897_2025.csv`) and the Russian 100k+ city rows in `MASTER_population_long.csv.gz` (unit_id starting `RU100K:`) are derived from Russian Wikipedia's list of Russian cities with over 100,000 people and are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), attribution: Wikipedia contributors (underlying figures from Rosstat). Wikidata-derived values are CC0.
 
 ## Citation
-Culnane, L. (2026). *The 300K Rule* (data and code, version 0.1). See `CITATION.cff`.
+Culnane, L. F. (2026). *The 300K Rule* (data and code, version 0.1). See `CITATION.cff`.

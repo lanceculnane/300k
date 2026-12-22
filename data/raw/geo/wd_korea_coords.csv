@@ -1,0 +1,328 @@
+item,ko,coord,parentko
+http://www.wikidata.org/entity/Q50255,양평군,Point(127.490277777 37.489722222),경기도
+http://www.wikidata.org/entity/Q50258,연천군,Point(127.076388888 38.094166666),경기도
+http://www.wikidata.org/entity/Q50257,여주시,Point(127.638333333 37.293888888),경기도
+http://www.wikidata.org/entity/Q50243,보성군,Point(127.081666666 34.770555555),전남광주통합특별시
+http://www.wikidata.org/entity/Q50241,무안군,Point(126.471388888 34.989722222),전남광주통합특별시
+http://www.wikidata.org/entity/Q50241,무안군,Point(126.44041 34.95642),전남광주통합특별시
+http://www.wikidata.org/entity/Q50247,부여군,Point(126.9125 36.281944444),충청남도
+http://www.wikidata.org/entity/Q50247,부여군,Point(126.85802 36.26257),충청남도
+http://www.wikidata.org/entity/Q50244,보은군,Point(127.718611111 36.484444444),충청북도
+http://www.wikidata.org/entity/Q50245,봉화군,Point(128.746388888 36.888055555),경상북도
+http://www.wikidata.org/entity/Q50250,성주군,Point(128.285833333 35.917777777),경상북도
+http://www.wikidata.org/entity/Q50261,영동군,Point(127.776388888 36.175),충청북도
+http://www.wikidata.org/entity/Q50309,옥천군,Point(127.568611111 36.300833333),충청북도
+http://www.wikidata.org/entity/Q50315,음성군,Point(127.689722222 36.935277777),충청북도
+http://www.wikidata.org/entity/Q50327,진천군,Point(127.443333333 36.856666666),충청북도
+http://www.wikidata.org/entity/Q50324,증평군,Point(127.581944444 36.784722222),충청북도
+http://www.wikidata.org/entity/Q50333,청원군,Point(127.5668 36.64337),충청북도
+http://www.wikidata.org/entity/Q50333,청원군,Point(127.4 36.633333333),충청북도
+http://www.wikidata.org/entity/Q50215,군위군,Point(128.572777777 36.234722222),대구광역시
+http://www.wikidata.org/entity/Q50239,달성군,Point(128.43333333 35.76666667),대구광역시
+http://www.wikidata.org/entity/Q8684,서울특별시,Point(126.99 37.56),대한민국
+http://www.wikidata.org/entity/Q16520,부산광역시,Point(129.075 35.18),대한민국
+http://www.wikidata.org/entity/Q20921,대전광역시,Point(127.385 36.35),대한민국
+http://www.wikidata.org/entity/Q20927,대구광역시,Point(128.601666666 35.871666666),대한민국
+http://www.wikidata.org/entity/Q20929,세종특별자치시,Point(127.282234 36.487002),대한민국
+http://www.wikidata.org/entity/Q20934,인천광역시,Point(126.648611111 37.463888888),대한민국
+http://www.wikidata.org/entity/Q50310,옹진군,Point(126.17833333 37.21388889),인천광역시
+http://www.wikidata.org/entity/Q50217,기장군,Point(129.20076 35.29721),부산광역시
+http://www.wikidata.org/entity/Q50217,기장군,Point(129.221666666 35.25),부산광역시
+http://www.wikidata.org/entity/Q50242,무주군,Point(127.660555555 36.006944444),전북특별자치도
+http://www.wikidata.org/entity/Q50246,부안군,Point(126.731944444 35.728055555),전북특별자치도
+http://www.wikidata.org/entity/Q50243,보성군,Point(127.081666666 34.770555555),전라남도
+http://www.wikidata.org/entity/Q138870299,전남광주통합특별시,Point(127.0 35.0),대한민국
+http://www.wikidata.org/entity/Q42061,고양시,Point(126.835 37.656388888),경기도
+http://www.wikidata.org/entity/Q42066,광명시,Point(126.866388888 37.477222222),경기도
+http://www.wikidata.org/entity/Q42064,과천시,Point(126.989166666 37.428888888),경기도
+http://www.wikidata.org/entity/Q42071,구리시,Point(127.142777777 37.594722222),경기도
+http://www.wikidata.org/entity/Q42069,광주시,Point(127.259166666 37.409166666),경기도
+http://www.wikidata.org/entity/Q42075,군포시,Point(126.946944444 37.3675),경기도
+http://www.wikidata.org/entity/Q42080,김포시,Point(126.714166666 37.623611111),경기도
+http://www.wikidata.org/entity/Q42084,남양주시,Point(127.214166666 37.636666666),경기도
+http://www.wikidata.org/entity/Q42092,동두천시,Point(127.063333333 37.913333333),경기도
+http://www.wikidata.org/entity/Q42099,부천시,Point(126.783055555 37.498888888),경기도
+http://www.wikidata.org/entity/Q42108,성남시,Point(127.137777777 37.438611111),경기도
+http://www.wikidata.org/entity/Q42113,시흥시,Point(126.802951 37.380252),경기도
+http://www.wikidata.org/entity/Q42119,안성시,Point(127.279722222 37.007777777),경기도
+http://www.wikidata.org/entity/Q42117,안산시,Point(126.821944444 37.323611111),경기도
+http://www.wikidata.org/entity/Q42120,안양시,Point(126.926944444 37.3925),경기도
+http://www.wikidata.org/entity/Q42124,양주시,Point(127.045833333 37.785277777),경기도
+http://www.wikidata.org/entity/Q42129,오산시,Point(127.069444444 37.145),경기도
+http://www.wikidata.org/entity/Q42134,의왕시,Point(126.968333333 37.344722222),경기도
+http://www.wikidata.org/entity/Q42135,의정부시,Point(127.038888888 37.748611111),경기도
+http://www.wikidata.org/entity/Q42136,이천시,Point(127.4425 37.279166666),경기도
+http://www.wikidata.org/entity/Q42154,평택시,Point(127.088888888 36.994722222),경기도
+http://www.wikidata.org/entity/Q42155,포천시,Point(127.199166666 37.894444444),경기도
+http://www.wikidata.org/entity/Q42153,파주시,Point(126.816944444 37.832777777),경기도
+http://www.wikidata.org/entity/Q42159,하남시,Point(127.214722222 37.539166666),경기도
+http://www.wikidata.org/entity/Q42160,화성시,Point(126.766666666 37.2),경기도
+http://www.wikidata.org/entity/Q50203,가평군,Point(127.513888888 37.831388888),경기도
+http://www.wikidata.org/entity/Q50205,강화군,Point(126.48944444 37.73888889),인천광역시
+http://www.wikidata.org/entity/Q50249,서천군,Point(126.691388888 36.080277777),충청남도
+http://www.wikidata.org/entity/Q50307,예산군,Point(126.845 36.679166666),충청남도
+http://www.wikidata.org/entity/Q50335,태안군,Point(126.297777777 36.756388888),충청남도
+http://www.wikidata.org/entity/Q50332,청양군,Point(126.84288 36.44586),충청남도
+http://www.wikidata.org/entity/Q50332,청양군,Point(126.804444444 36.451111111),충청남도
+http://www.wikidata.org/entity/Q50343,홍성군,Point(126.662777777 36.599444444),충청남도
+http://www.wikidata.org/entity/Q41283,광주광역시,Point(126.916666666 35.166666666),대한민국
+http://www.wikidata.org/entity/Q65305270,파주 다율리 당하리 지석묘군,Point(126.740277777 37.7475),경기도
+http://www.wikidata.org/entity/Q82327330,춘천 발산리 고인돌군,Point(127.760833333 37.962777777),강원특별자치도
+http://www.wikidata.org/entity/Q42143,제천시,Point(128.211944444 37.136111111),충청북도
+http://www.wikidata.org/entity/Q42147,청주시,Point(127.489722222 36.637222222),충청북도
+http://www.wikidata.org/entity/Q50213,괴산군,Point(127.794722222 36.810833333),충청북도
+http://www.wikidata.org/entity/Q50220,단양군,Point(128.362777777 36.985),충청북도
+http://www.wikidata.org/entity/Q65305270,파주 다율리 당하리 지석묘군,Point(126.740277777 37.7475),파주시
+http://www.wikidata.org/entity/Q138870299,전남광주통합특별시,Point(127.0 35.0),호남 지방
+http://www.wikidata.org/entity/Q50254,양양군,Point(128.616666666 38.066666666),강원특별자치도
+http://www.wikidata.org/entity/Q50253,양구군,Point(127.989444444 38.108055555),강원특별자치도
+http://www.wikidata.org/entity/Q50306,영월군,Point(128.473333333 37.187222222),강원특별자치도
+http://www.wikidata.org/entity/Q50318,인제군,Point(128.176944444 38.0675),강원특별자치도
+http://www.wikidata.org/entity/Q50323,정선군,Point(128.664722222 37.379166666),강원특별자치도
+http://www.wikidata.org/entity/Q50329,철원군,Point(127.44522 38.24391),강원특별자치도
+http://www.wikidata.org/entity/Q50329,철원군,Point(127.2175 38.209167),강원특별자치도
+http://www.wikidata.org/entity/Q50346,화천군,Point(127.714444444 38.1075),강원특별자치도
+http://www.wikidata.org/entity/Q50347,횡성군,Point(127.9875 37.489722222),강원특별자치도
+http://www.wikidata.org/entity/Q50344,홍천군,Point(127.88 37.6925),강원특별자치도
+http://www.wikidata.org/entity/Q50248,산청군,Point(127.874444444 35.414444444),경상남도
+http://www.wikidata.org/entity/Q50248,산청군,Point(127.87065 35.36625),경상남도
+http://www.wikidata.org/entity/Q50316,의령군,Point(128.261111111 35.319166666),경상남도
+http://www.wikidata.org/entity/Q50328,창녕군,Point(128.499444444 35.540277777),경상남도
+http://www.wikidata.org/entity/Q50338,함안군,Point(128.421388888 35.236944444),경상남도
+http://www.wikidata.org/entity/Q50339,함양군,Point(127.727222222 35.518333333),경상남도
+http://www.wikidata.org/entity/Q50341,합천군,Point(128.159444444 35.565555555),경상남도
+http://www.wikidata.org/entity/Q42062,공주시,Point(127.124722222 36.455555555),충청남도
+http://www.wikidata.org/entity/Q42060,계룡시,Point(127.248888888 36.274722222),충청남도
+http://www.wikidata.org/entity/Q42088,논산시,Point(127.084722222 36.203888888),충청남도
+http://www.wikidata.org/entity/Q42089,당진시,Point(126.629722222 36.894444444),충청남도
+http://www.wikidata.org/entity/Q42098,보령시,Point(126.616666666 36.333333333),충청남도
+http://www.wikidata.org/entity/Q42105,서산시,Point(126.452222222 36.781666666),충청남도
+http://www.wikidata.org/entity/Q42114,아산시,Point(126.916666666 36.35),충청남도
+http://www.wikidata.org/entity/Q42146,천안시,Point(127.1475 36.81),충청남도
+http://www.wikidata.org/entity/Q50216,금산군,Point(127.488888888 36.103055555),충청남도
+http://www.wikidata.org/entity/Q320551,대구 불로동 고분군,Point(128.644166666 35.915277777),대구광역시
+http://www.wikidata.org/entity/Q41278,울산광역시,Point(129.316666666 35.55),경상남도
+http://www.wikidata.org/entity/Q42057,거제시,Point(128.588611111 34.850277777),경상남도
+http://www.wikidata.org/entity/Q42082,김해시,Point(128.881111111 35.234166666),경상남도
+http://www.wikidata.org/entity/Q42096,밀양시,Point(128.748888888 35.493333333),경상남도
+http://www.wikidata.org/entity/Q42100,사천시,Point(128.3575 35.234722222),경상남도
+http://www.wikidata.org/entity/Q42123,양산시,Point(129.038611111 35.338611111),경상남도
+http://www.wikidata.org/entity/Q42144,진주시,Point(128.084722222 35.192777777),경상남도
+http://www.wikidata.org/entity/Q42152,통영시,Point(128.423611111 34.845833333),경상남도
+http://www.wikidata.org/entity/Q50206,거창군,Point(127.910277777 35.686111111),경상남도
+http://www.wikidata.org/entity/Q50208,고성군,Point(128.323611111 34.972777777),경상남도
+http://www.wikidata.org/entity/Q50208,고성군,Point(128.28244 35.01478),경상남도
+http://www.wikidata.org/entity/Q50263,영양군,Point(129.14196 36.69592),경상북도
+http://www.wikidata.org/entity/Q50263,영양군,Point(129.118611111 36.664166666),경상북도
+http://www.wikidata.org/entity/Q50260,영덕군,Point(129.31078 36.48125),경상북도
+http://www.wikidata.org/entity/Q50260,영덕군,Point(129.375 36.41),경상북도
+http://www.wikidata.org/entity/Q50308,예천군,Point(128.456944444 36.655555555),경상북도
+http://www.wikidata.org/entity/Q50308,예천군,Point(128.43007 36.65272),경상북도
+http://www.wikidata.org/entity/Q50314,울진군,Point(129.383333333 36.983333333),경상북도
+http://www.wikidata.org/entity/Q50317,의성군,Point(128.683333333 36.35),경상북도
+http://www.wikidata.org/entity/Q50330,청도군,Point(128.743055555 35.643611111),경상북도
+http://www.wikidata.org/entity/Q50331,청송군,Point(129.06 36.432777777),경상북도
+http://www.wikidata.org/entity/Q50334,칠곡군,Point(128.399703 35.994404),경상북도
+http://www.wikidata.org/entity/Q20444550,강화 고천리 고인돌군,Point(126.424722222 37.741388888),인천광역시
+http://www.wikidata.org/entity/Q65234950,검단 대곡동 지석묘군,Point(126.6575 37.629166666),인천광역시
+http://www.wikidata.org/entity/Q50252,신안군,Point(126.09872 34.83107),전라남도
+http://www.wikidata.org/entity/Q50259,영광군,Point(126.509444444 35.275),전라남도
+http://www.wikidata.org/entity/Q50259,영광군,Point(126.28701 35.28714),전라남도
+http://www.wikidata.org/entity/Q50262,영암군,Point(126.7 34.798333333),전라남도
+http://www.wikidata.org/entity/Q50262,영암군,Point(126.62651 34.7979),전라남도
+http://www.wikidata.org/entity/Q50311,완도군,Point(126.753055555 34.314166666),전라남도
+http://www.wikidata.org/entity/Q50311,완도군,Point(126.80659 34.26486),전라남도
+http://www.wikidata.org/entity/Q50322,장흥군,Point(126.9075 34.684444444),전라남도
+http://www.wikidata.org/entity/Q50322,장흥군,Point(126.91667 34.66667),전라남도
+http://www.wikidata.org/entity/Q50320,장성군,Point(126.76817 35.32734),전라남도
+http://www.wikidata.org/entity/Q50320,장성군,Point(126.784444444 35.297777777),전라남도
+http://www.wikidata.org/entity/Q50325,진도군,Point(126.261944444 34.483055555),전라남도
+http://www.wikidata.org/entity/Q50342,해남군,Point(126.5975 34.574166666),전라남도
+http://www.wikidata.org/entity/Q50340,함평군,Point(126.53221 35.11641),전라남도
+http://www.wikidata.org/entity/Q50340,함평군,Point(126.519444444 35.063888888),전라남도
+http://www.wikidata.org/entity/Q50345,화순군,Point(126.985 35.059444444),전라남도
+http://www.wikidata.org/entity/Q16094717,괴산 도명산 마애불상군,Point(127.818333333 36.654444444),충청북도
+http://www.wikidata.org/entity/Q31094,충주시,Point(127.932222222 36.970555555),충청북도
+http://www.wikidata.org/entity/Q31094,충주시,Point(127.877222222 37.017777777),충청북도
+http://www.wikidata.org/entity/Q50251,순창군,Point(127.142777777 35.373611111),전북특별자치도
+http://www.wikidata.org/entity/Q50312,완주군,Point(127.253888888 35.891388888),전북특별자치도
+http://www.wikidata.org/entity/Q50312,완주군,Point(127.14752 35.84509),전북특별자치도
+http://www.wikidata.org/entity/Q50319,임실군,Point(127.279444444 35.613055555),전북특별자치도
+http://www.wikidata.org/entity/Q50321,장수군,Point(127.519444444 35.646388888),전북특별자치도
+http://www.wikidata.org/entity/Q50326,진안군,Point(127.425277777 35.791666666),전북특별자치도
+http://www.wikidata.org/entity/Q42074,군산시,Point(126.711388888 35.978611111),전북특별자치도
+http://www.wikidata.org/entity/Q42077,김제시,Point(126.888888888 35.801666666),전북특별자치도
+http://www.wikidata.org/entity/Q42087,남원시,Point(127.385833333 35.41),전북특별자치도
+http://www.wikidata.org/entity/Q42137,익산시,Point(126.954444444 35.943888888),전북특별자치도
+http://www.wikidata.org/entity/Q42140,전주시,Point(127.1475 35.823888888),전북특별자치도
+http://www.wikidata.org/entity/Q42141,정읍시,Point(126.856111111 35.565277777),전북특별자치도
+http://www.wikidata.org/entity/Q50210,고창군,Point(126.7 35.433333333),전북특별자치도
+http://www.wikidata.org/entity/Q42083,나주시,Point(126.7175 35.028333333),전라남도
+http://www.wikidata.org/entity/Q50204,강진군,Point(126.77 34.640555555),전라남도
+http://www.wikidata.org/entity/Q50211,고흥군,Point(127.33333 34.58333),전라남도
+http://www.wikidata.org/entity/Q50211,고흥군,Point(127.285833333 34.609444444),전라남도
+http://www.wikidata.org/entity/Q50214,구례군,Point(127.464444444 35.209444444),전라남도
+http://www.wikidata.org/entity/Q50212,곡성군,Point(127.295277777 35.280833333),전라남도
+http://www.wikidata.org/entity/Q50212,곡성군,Point(127.2628 35.21449),전라남도
+http://www.wikidata.org/entity/Q50240,담양군,Point(126.983888888 35.318888888),전라남도
+http://www.wikidata.org/entity/Q50240,담양군,Point(126.98787 35.28892),전라남도
+http://www.wikidata.org/entity/Q50241,무안군,Point(126.471388888 34.989722222),전라남도
+http://www.wikidata.org/entity/Q50241,무안군,Point(126.44041 34.95642),전라남도
+http://www.wikidata.org/entity/Q485570,울릉군,Point(130.9 37.483333333),경상북도
+http://www.wikidata.org/entity/Q12583855,경주 남산 칠불암 마애불상군,Point(129.235555555 35.771388888),경상북도
+http://www.wikidata.org/entity/Q12585418,구미 낙산리 고분군,Point(128.351111111 36.256472222),경상북도
+http://www.wikidata.org/entity/Q21059841,의성 금성산 고분군,Point(128.671388888 36.274444444),경상북도
+http://www.wikidata.org/entity/Q188624,평창군,Point(128.390277777 37.368888888),강원특별자치도
+http://www.wikidata.org/entity/Q22972722,강원원주혁신도시,Point(127.9714 37.3185),강원특별자치도
+http://www.wikidata.org/entity/Q243327,창원시,Point(128.681111111 35.228055555),경상남도
+http://www.wikidata.org/entity/Q16095334,창원 신방리 음나무 군,Point(128.677777777 35.288333333),경상남도
+http://www.wikidata.org/entity/Q20444485,계성고분군,Point(128.51025 35.482166666),경상남도
+http://www.wikidata.org/entity/Q20445103,창녕 교동과 송현동 고분군,Point(128.503333 35.546389),경상남도
+http://www.wikidata.org/entity/Q20445617,함안 말이산 고분군,Point(128.404722 35.273611),경상남도
+http://www.wikidata.org/entity/Q20652086,진양 오방산 조선조 팔각형 고분군,Point(128.106388888 35.305833333),경상남도
+http://www.wikidata.org/entity/Q27264492,양산시,Point(129.036111111 35.398611111),경상남도
+http://www.wikidata.org/entity/Q27275607,밀양시,Point(128.786944444 35.4975),경상남도
+http://www.wikidata.org/entity/Q27286246,통영시,Point(128.397222222 34.873611111),경상남도
+http://www.wikidata.org/entity/Q27288670,진주시,Point(128.124166666 35.204444444),경상남도
+http://www.wikidata.org/entity/Q33451755,김해시,Point(128.881111111 35.234166666),경상남도
+http://www.wikidata.org/entity/Q65294906,창녕 사리 배롱나무군,Point(128.528444444 35.492222222),경상남도
+http://www.wikidata.org/entity/Q26123,남해군,Point(127.894444444 34.839444444),경상남도
+http://www.wikidata.org/entity/Q26212,하동군,Point(127.77291 35.13628),경상남도
+http://www.wikidata.org/entity/Q26212,하동군,Point(127.749166666 35.069444444),경상남도
+http://www.wikidata.org/entity/Q27288910,아산시,Point(126.977777777 36.807777777),충청남도
+http://www.wikidata.org/entity/Q493206,판교신도시,Point(127.1019 37.3964),경기도
+http://www.wikidata.org/entity/Q16014771,위례신도시,Point(127.144296 37.478306),경기도
+http://www.wikidata.org/entity/Q20445323,용인 보정동 고분군,Point(127.095833333 37.295833333),경기도
+http://www.wikidata.org/entity/Q18459,용인시,Point(127.201111111 37.236111111),경기도
+http://www.wikidata.org/entity/Q20714,수원시,Point(127.01 37.285833333),경기도
+http://www.wikidata.org/entity/Q27275824,남원시,Point(127.431944444 35.429722222),전북특별자치도
+http://www.wikidata.org/entity/Q27278251,군산시,Point(126.683333333 35.935833333),전북특별자치도
+http://www.wikidata.org/entity/Q27279481,김제시,Point(126.9075 35.806944444),전북특별자치도
+http://www.wikidata.org/entity/Q27283859,익산시,Point(126.988888888 36.037222222),전북특별자치도
+http://www.wikidata.org/entity/Q27287423,정읍시,Point(126.916666666 35.6),전북특별자치도
+http://www.wikidata.org/entity/Q27952407,고창 죽림리 지석묘군,Point(126.646111111 35.4475),전북특별자치도
+http://www.wikidata.org/entity/Q12601105,서울 석촌동 고분군,Point(127.10220278 37.50373056),서울특별시
+http://www.wikidata.org/entity/Q12618620,창덕궁 회화나무 군,Point(126.991666666 37.5825),서울특별시
+http://www.wikidata.org/entity/Q16014771,위례신도시,Point(127.144296 37.478306),서울특별시
+http://www.wikidata.org/entity/Q42056,강릉시,Point(128.896111111 37.755555555),강원특별자치도
+http://www.wikidata.org/entity/Q42093,동해시,Point(129.11357 37.52345),강원특별자치도
+http://www.wikidata.org/entity/Q42102,삼척시,Point(129.170833333 37.440555555),강원특별자치도
+http://www.wikidata.org/entity/Q42109,속초시,Point(128.591111111 38.208333333),강원특별자치도
+http://www.wikidata.org/entity/Q42131,원주시,Point(127.920833333 37.341666666),강원특별자치도
+http://www.wikidata.org/entity/Q42131,원주시,Point(127.921388888 37.321111111),강원특별자치도
+http://www.wikidata.org/entity/Q42150,태백시,Point(128.986111111 37.173055555),강원특별자치도
+http://www.wikidata.org/entity/Q42148,춘천시,Point(127.734166666 37.874722222),강원특별자치도
+http://www.wikidata.org/entity/Q50209,고성군,Point(128.469722222 38.380833333),강원특별자치도
+http://www.wikidata.org/entity/Q50252,신안군,Point(126.09872 34.83107),전남광주통합특별시
+http://www.wikidata.org/entity/Q50259,영광군,Point(126.509444444 35.275),전남광주통합특별시
+http://www.wikidata.org/entity/Q50259,영광군,Point(126.28701 35.28714),전남광주통합특별시
+http://www.wikidata.org/entity/Q50262,영암군,Point(126.7 34.798333333),전남광주통합특별시
+http://www.wikidata.org/entity/Q50262,영암군,Point(126.62651 34.7979),전남광주통합특별시
+http://www.wikidata.org/entity/Q50311,완도군,Point(126.753055555 34.314166666),전남광주통합특별시
+http://www.wikidata.org/entity/Q50311,완도군,Point(126.80659 34.26486),전남광주통합특별시
+http://www.wikidata.org/entity/Q50313,울주군,Point(129.2 35.54),울산광역시
+http://www.wikidata.org/entity/Q50322,장흥군,Point(126.9075 34.684444444),전남광주통합특별시
+http://www.wikidata.org/entity/Q50322,장흥군,Point(126.91667 34.66667),전남광주통합특별시
+http://www.wikidata.org/entity/Q50320,장성군,Point(126.76817 35.32734),전남광주통합특별시
+http://www.wikidata.org/entity/Q50320,장성군,Point(126.784444444 35.297777777),전남광주통합특별시
+http://www.wikidata.org/entity/Q50325,진도군,Point(126.261944444 34.483055555),전남광주통합특별시
+http://www.wikidata.org/entity/Q50342,해남군,Point(126.5975 34.574166666),전남광주통합특별시
+http://www.wikidata.org/entity/Q50340,함평군,Point(126.53221 35.11641),전남광주통합특별시
+http://www.wikidata.org/entity/Q50340,함평군,Point(126.519444444 35.063888888),전남광주통합특별시
+http://www.wikidata.org/entity/Q50345,화순군,Point(126.985 35.059444444),전남광주통합특별시
+http://www.wikidata.org/entity/Q20445323,용인 보정동 고분군,Point(127.095833333 37.295833333),용인시
+http://www.wikidata.org/entity/Q42059,경산시,Point(128.733333333 35.816666666),경상북도
+http://www.wikidata.org/entity/Q42073,구미시,Point(128.354444444 36.21),경상북도
+http://www.wikidata.org/entity/Q42078,김천시,Point(128.115277777 36.119166666),경상북도
+http://www.wikidata.org/entity/Q42095,문경시,Point(128.201388888 36.593888888),경상북도
+http://www.wikidata.org/entity/Q42097,경주시,Point(129.216666666 35.85),경상북도
+http://www.wikidata.org/entity/Q42116,안동시,Point(128.725 36.565555555),경상북도
+http://www.wikidata.org/entity/Q42126,영주시,Point(128.630833333 36.821666666),경상북도
+http://www.wikidata.org/entity/Q42128,영천시,Point(128.938611111 35.973333333),경상북도
+http://www.wikidata.org/entity/Q42157,포항시,Point(129.365 36.032222222),경상북도
+http://www.wikidata.org/entity/Q42163,상주시,Point(128.160555555 36.415277777),경상북도
+http://www.wikidata.org/entity/Q50207,고령군,Point(128.268888888 35.730277777),경상북도
+http://www.wikidata.org/entity/Q490106,북제주군,Point(126.35 33.333333333),제주특별자치도
+http://www.wikidata.org/entity/Q490828,남제주군,Point(126.7 33.366666666),제주특별자치도
+http://www.wikidata.org/entity/Q55736563,거문오름 용암동굴계 상류동굴군,Point(126.743888888 33.490277777),제주특별자치도
+http://www.wikidata.org/entity/Q42103,서귀포시,Point(126.56 33.249722222),제주특별자치도
+http://www.wikidata.org/entity/Q42142,제주시,Point(126.521944444 33.509722222),제주특별자치도
+http://www.wikidata.org/entity/Q20921,대전광역시,Point(127.385 36.35),한국과학기술원
+http://www.wikidata.org/entity/Q12616419,제주 성읍리 느티나무 및 팽나무 군,Point(126.801166666 33.387944444),서귀포시
+http://www.wikidata.org/entity/Q31178979,광주 충효동 왕버들 군,Point(127.000833333 35.184722222),광주시
+http://www.wikidata.org/entity/Q55727608,광주 삼거동 고인돌군,Point(126.6725 35.152222222),광주광역시
+http://www.wikidata.org/entity/Q12598929,부여 능산리 고분군,Point(126.9425 36.27611111),부여군
+http://www.wikidata.org/entity/Q16094717,괴산 도명산 마애불상군,Point(127.818333333 36.654444444),괴산군
+http://www.wikidata.org/entity/Q19940026,부안 구암리 지석묘군,Point(126.65375 35.708361111),부안군
+http://www.wikidata.org/entity/Q55728640,남면 송암리 고인돌군,Point(126.494444444 36.130555555),부여군
+http://www.wikidata.org/entity/Q55730469,부여 태양리 고인돌군,Point(126.810555555 36.255),부여군
+http://www.wikidata.org/entity/Q55730910,석성 석성리 고인돌군,Point(126.990277777 36.225277777),부여군
+http://www.wikidata.org/entity/Q12618278,진안 평지리 이팝나무 군,Point(127.3669765 35.7353365),진안군
+http://www.wikidata.org/entity/Q21059841,의성 금성산 고분군,Point(128.671388888 36.274444444),의성군
+http://www.wikidata.org/entity/Q495387,마산시,Point(128.55 35.183333333),아산시
+http://www.wikidata.org/entity/Q16014771,위례신도시,Point(127.144296 37.478306),성남시
+http://www.wikidata.org/entity/Q42067,광양시,Point(127.701666666 34.940277777),전남광주통합특별시
+http://www.wikidata.org/entity/Q42083,나주시,Point(126.7175 35.028333333),전라도
+http://www.wikidata.org/entity/Q42083,나주시,Point(126.7175 35.028333333),전남광주통합특별시
+http://www.wikidata.org/entity/Q42094,목포시,Point(126.388611111 34.793611111),전남광주통합특별시
+http://www.wikidata.org/entity/Q42112,순천시,Point(127.4875 34.950555555),전남광주통합특별시
+http://www.wikidata.org/entity/Q42125,여수시,Point(127.662163 34.760689),전남광주통합특별시
+http://www.wikidata.org/entity/Q50204,강진군,Point(126.77 34.640555555),전남광주통합특별시
+http://www.wikidata.org/entity/Q50211,고흥군,Point(127.33333 34.58333),전남광주통합특별시
+http://www.wikidata.org/entity/Q50211,고흥군,Point(127.285833333 34.609444444),전남광주통합특별시
+http://www.wikidata.org/entity/Q50214,구례군,Point(127.464444444 35.209444444),전남광주통합특별시
+http://www.wikidata.org/entity/Q50212,곡성군,Point(127.295277777 35.280833333),전남광주통합특별시
+http://www.wikidata.org/entity/Q50212,곡성군,Point(127.2628 35.21449),전남광주통합특별시
+http://www.wikidata.org/entity/Q50240,담양군,Point(126.983888888 35.318888888),전남광주통합특별시
+http://www.wikidata.org/entity/Q50240,담양군,Point(126.98787 35.28892),전남광주통합특별시
+http://www.wikidata.org/entity/Q20445626,합천 옥전 고분군,Point(128.279167 35.581667),합천군
+http://www.wikidata.org/entity/Q21060766,함평 예덕리 신덕 고분군,Point(126.60694444 35.22055556),함평군
+http://www.wikidata.org/entity/Q12613701,일산신도시,Point(126.75 37.666667),고양시
+http://www.wikidata.org/entity/Q19940912,경산 임당동과 조영동 고분군,Point(128.749671 35.839975),경산시
+http://www.wikidata.org/entity/Q20444485,계성고분군,Point(128.51025 35.482166666),창녕군
+http://www.wikidata.org/entity/Q20445103,창녕 교동과 송현동 고분군,Point(128.503333 35.546389),창녕군
+http://www.wikidata.org/entity/Q20445617,함안 말이산 고분군,Point(128.404722 35.273611),함안군
+http://www.wikidata.org/entity/Q320551,대구 불로동 고분군,Point(128.644166666 35.915277777),동구
+http://www.wikidata.org/entity/Q12621823,평촌신도시,Point(126.9547 37.3881),동안구
+http://www.wikidata.org/entity/Q16014771,위례신도시,Point(127.144296 37.478306),송파구
+http://www.wikidata.org/entity/Q65234950,검단 대곡동 지석묘군,Point(126.6575 37.629166666),서구
+http://www.wikidata.org/entity/Q12584187,고령 지산동 고분군,Point(128.251944 35.7275),고령군
+http://www.wikidata.org/entity/Q65234551,강화 교산리 고인돌군,Point(126.3904724 37.8070178),강화군
+http://www.wikidata.org/entity/Q65234576,강화 오상리 고인돌군,Point(126.3871245 37.7360866),강화군
+http://www.wikidata.org/entity/Q12585418,구미 낙산리 고분군,Point(128.351111111 36.256472222),구미시
+http://www.wikidata.org/entity/Q20445148,김해 대성동 고분군,Point(128.872389 35.237444),김해시
+http://www.wikidata.org/entity/Q625955,동탄신도시,Point(127.112 37.218),화성시
+http://www.wikidata.org/entity/Q16014771,위례신도시,Point(127.144296 37.478306),하남시
+http://www.wikidata.org/entity/Q488965,송도국제도시,Point(126.645 37.385),송도동
+http://www.wikidata.org/entity/Q16180469,제주영어교육도시,Point(126.281986 33.287937),대정읍
+http://www.wikidata.org/entity/Q20927,대구광역시,Point(128.601666666 35.871666666),영남 지방
+http://www.wikidata.org/entity/Q16014770,운정신도시,Point(126.80667 37.70667),파주시
+http://www.wikidata.org/entity/Q17162770,파주출판도시,Point(126.686186 37.706523),파주시
+http://www.wikidata.org/entity/Q55727591,광양 지곡리 각비 고인돌군,Point(127.576111111 34.991944444),광양시
+http://www.wikidata.org/entity/Q55732641,유당공원 내 비군,Point(127.592222222 34.970555555),광양시
+http://www.wikidata.org/entity/Q12616413,제주 산천단 곰솔 군,Point(126.554166666 33.4475),제주시
+http://www.wikidata.org/entity/Q55732177,오산 금암리 지석묘군,Point(127.047274 37.172907),오산시
+http://www.wikidata.org/entity/Q12584267,고성 내산리 고분군,Point(128.461944444 35.041944444),고성군
+http://www.wikidata.org/entity/Q16092258,고성 송학동 고분군,Point(128.320278 34.980278),고성군
+http://www.wikidata.org/entity/Q27952407,고창 죽림리 지석묘군,Point(126.646111111 35.4475),고창군
+http://www.wikidata.org/entity/Q20445421,남원 유곡리 및 두락리 고분군,Point(127.619722 35.507778),남원시
+http://www.wikidata.org/entity/Q21060766,함평 예덕리 신덕 고분군,Point(126.60694444 35.22055556),전라남도
+http://www.wikidata.org/entity/Q65275863,옥대고인돌군,Point(126.2867291 34.4413241),전라남도
+http://www.wikidata.org/entity/Q195890,연기군,Point(127.292 36.5929),
+http://www.wikidata.org/entity/Q12583212,개령암지 마애불상군,Point(127.543138888 35.36925),
+http://www.wikidata.org/entity/Q12583856,경주 남산 탑곡 마애불상군,Point(129.232777777 35.814444444),
+http://www.wikidata.org/entity/Q12603489,순흥 안씨 양도공파 묘군,Point(126.908333333 37.458055555),
+http://www.wikidata.org/entity/Q16092507,김해 구산동 고분군,Point(128.877222222 35.243888888),
+http://www.wikidata.org/entity/Q16094826,성주 성산동 고분군,Point(128.298333333 35.905555555),
+http://www.wikidata.org/entity/Q16095309,경주 금척리 고분군,Point(129.12 35.833333333),
+http://www.wikidata.org/entity/Q16172711,선산군,Point(128.2975 36.24083),
+http://www.wikidata.org/entity/Q17446069,산본신도시,Point(128.76666667 35.21666667),
+http://www.wikidata.org/entity/Q20444771,양산 북정리 고분군,Point(129.049722222 35.356388888),
+http://www.wikidata.org/entity/Q20444784,양산 신기리 고분군,Point(129.065833333 35.347222222),
+http://www.wikidata.org/entity/Q20444792,양산 중부동 고분군,Point(129.045555555 35.340555555),
+http://www.wikidata.org/entity/Q27283999,강화군,Point(126.48556 37.74722),
+http://www.wikidata.org/entity/Q27288655,진안군,Point(127.42528 35.79167),
+http://www.wikidata.org/entity/Q66201394,가야고분군,Point(128.873725 35.237263888),
+http://www.wikidata.org/entity/Q12583855,경주 남산 칠불암 마애불상군,Point(129.235555555 35.771388888),경주시
+http://www.wikidata.org/entity/Q12583863,경주 단석산 신선사 마애불상군,Point(129.071666666 35.800277777),경주시
+http://www.wikidata.org/entity/Q16092225,경주 양남 주상절리군,Point(129.475 35.685555555),경주시

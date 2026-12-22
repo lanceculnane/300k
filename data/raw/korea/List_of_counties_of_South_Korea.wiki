@@ -1,0 +1,825 @@
+{{Short description|none}}
+{{Infobox Korean name/auto
+|image=Counties in South Korea.svg
+|caption=Map of South Korean counties in teal
+|hangul=군
+|hanja=郡
+}}
+{{Administrative divisions of South Korea}}
+The [[Gun (administrative division)|counties]] of South Korea are a second-level administrative division.
+
+There have been 82 counties in South Korea since [[Cheongwon County]] was dissolved on July 1, 2014 and consolidated by Cheongju.
+
+{| class="wikitable sortable" style="text-align:right;"
+! County !! [[Hangul]] !! [[Hanja]] !! Province !! Population<br />{{small|(2010)}} !! Area<br />{{small|(km<sup>2</sup>)}}
+|-
+|align="left"| [[Gijang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|기장군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|機張郡}}</span>
+|align="left"| <span style="display:none">Citya</span>''[[Busan]]'' {{small|(Metropolitan city)}}<ref>{{cite web|title=Autonomous Districts|url=http://english.busan.go.kr/02government/07_01.jsp|publisher=City of Busan|access-date=19 March 2013}}</ref>
+| 103,784
+| 217.9
+|-
+|align="left"| [[Dalseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|달성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|達城郡}}</span>
+|align="left"| <span style="display:none">Cityb</span>''[[Daegu]]'' {{small|(Metropolitan city)}}<ref>{{cite web|title=District Offices|url=http://english.daegu.go.kr/cms/cms.asp?Menu=414|publisher=City of Daegu|access-date=19 March 2013}}</ref>
+| 160,363
+| 427.03
+|-
+|align="left"| [[Gunwi County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|군위군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|軍威郡}}</span>
+|align="left"| <span style="display:none">Cityb</span>''[[Daegu]]'' {{small|(Metropolitan city)}}
+| 19,993
+| 614.15
+|-
+|align="left"| [[Ganghwa County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|강화군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|江華郡}}</span>
+|align="left"| <span style="display:none">Cityc</span>''[[Incheon]]'' {{small|(Metropolitan city)}}<ref>{{cite web|title=Administrative District|url=http://www.incheon.go.kr/icweb/html/web39/039001005.html|publisher=Incheon City|access-date=19 March 2013|url-status=dead|archive-url=https://web.archive.org/web/20131104131030/http://www.incheon.go.kr/icweb/html/web39/039001005.html|archive-date=4 November 2013}}</ref>
+| 30,643
+| 411.4
+|-
+|align="left"| [[Ongjin County, Incheon|Ongjin County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|옹진군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|甕津郡}}</span>
+|align="left"| <span style="display:none">Cityc</span>''[[Incheon]]'' {{small|(Metropolitan city)}}
+| 11,202
+| 172.48{{efn|[[Division of Korea|Divided county]], its [[List of second-level administrative divisions of North Korea|North Korean counterpart]] is [[Ongjin County, South Hwanghae]]}}
+|-
+|align="left"| [[Ulju County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|울주군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|蔚州郡}}</span>
+|align="left"| <span style="display:none">Cityd</span>''[[Ulsan]]'' {{small|(Metropolitan city)}}<ref>{{cite web|title=Administrative Districts & Population|url=http://english.ulsan.go.kr/aboutulsan/Population.jsp?mNum=1&sNum=2|publisher=Ulsan City|access-date=19 March 2013|url-status=dead|archive-url=https://web.archive.org/web/20140104205243/http://english.ulsan.go.kr/aboutulsan/Population.jsp?mNum=1&sNum=2|archive-date=4 January 2014}}</ref>
+| 202,292
+| 754.94
+|-
+|align="left"| [[Gapyeong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|가평군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|加平郡}}</span>
+|align="left"| [[Gyeonggi Province|Gyeonggi]]<ref>{{cite web|title=Population|url=http://english.gg.go.kr/global/contents.do?lang=ENG&pageCode=1314|publisher=Gyeonggi Province|access-date=19 March 2013|url-status=dead|archive-url=https://archive.today/20130413133532/http://english.gg.go.kr/global/contents.do?lang=ENG&pageCode=1314|archive-date=13 April 2013}}</ref>
+| 59,916
+| 843.26
+|-
+|align="left"| [[Yangpyeong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|양평군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|楊平郡}}</span>
+|align="left"| [[Gyeonggi Province|Gyeonggi]]
+| 96,950
+| 877.76
+|-
+|align="left"| [[Yeoncheon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|연천군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|漣川郡}}</span>
+|align="left"| [[Gyeonggi Province|Gyeonggi]]
+| 45,973
+| 675.22
+|-
+|align="left"| [[Cheorwon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|철원군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|鐵原郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]<ref>{{cite web|title=Administrative Districts|url=http://eng.gwd.go.kr/sub1/01_04_05.asp|publisher=Gangwon Province|access-date=19 March 2013|url-status=dead|archive-url=https://web.archive.org/web/20130710121301/http://eng.gwd.go.kr/sub1/01_04_05.asp|archive-date=10 July 2013}}</ref>
+| 43,271
+| 899.82{{efn|[[Division of Korea|Divided county]], its [[List of second-level administrative divisions of North Korea|North Korean counterpart]] is [[Chorwon County]]}}
+|-
+|align="left"| [[Goseong County, Gangwon|Goseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|고성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|高城郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 26,753
+| 664.34{{efn|[[Division of Korea|Divided county]], its [[List of second-level administrative divisions of North Korea|North Korean counterpart]] is [[Kosong County]]}}
+|-
+|align="left"| [[Hoengseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|횡성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|橫城郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 37,798
+| 997.82
+|-
+|align="left"| [[Hongcheon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|홍천군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|洪川郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 62,888
+| 1,820.14
+|-
+|align="left"| [[Hwacheon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|화천군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|華川郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 22,119
+| 908.93
+|-
+|align="left"| [[Inje County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|인제군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|麟蹄郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 28,765
+| 1,646.08
+|-
+|align="left"| [[Jeongseon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|정선군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|旌善郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 35,980
+| 1,220.67
+|-
+|align="left"| [[Pyeongchang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|평창군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|平昌郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 37,522
+| 1,463.83
+|-
+|align="left"| [[Yanggu County, Gangwon|Yanggu County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|양구군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|楊口郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 19,363
+| 701.53
+|-
+|align="left"| [[Yangyang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|양양군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|襄陽郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 25,475
+| 629.32
+|-
+|align="left"| [[Yeongwol County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|영월군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|寧越郡}}</span>
+|align="left"| [[Gangwon Province (South Korea)|Gangwon]]
+| 35,050
+| 1,127.45
+|-
+|align="left"| [[Boeun County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|보은군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|報恩郡}}</span>
+|align="left"| [[North Chungcheong Province|North Chungcheong]]<ref>{{cite web|title=Administrative Districts|url=http://eng.cb21.net/home/sub.do?menu_key=14|publisher=North Chungcheong Province|access-date=19 March 2013}}</ref>
+| 30,509
+| 584.26
+|-
+|align="left"| [[Danyang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|단양군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|丹陽郡}}</span>
+|align="left"| [[North Chungcheong Province|North Chungcheong]]
+| 28,165
+| 780.16
+|-
+|align="left"| [[Eumseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|음성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|陰城郡}}</span>
+|align="left"| [[North Chungcheong Province|North Chungcheong]]
+| 84,088
+| 520.12
+|-
+|align="left"| [[Goesan County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|괴산군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|槐山郡}}</span>
+|align="left"| [[North Chungcheong Province|North Chungcheong]]
+| 31,392
+| 842
+|-
+|align="left"| [[Jincheon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|진천군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|鎭川郡}}</span>
+|align="left"| [[North Chungcheong Province|North Chungcheong]]
+| 61,915
+| 407.38
+|-
+|align="left"| [[Okcheon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|옥천군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|沃川郡}}</span>
+|align="left"| [[North Chungcheong Province|North Chungcheong]]
+| 49,730
+| 537.13
+|-
+|align="left"| [[Jeungpyeong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|증평군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|曾坪郡}}</span>
+|align="left"| [[North Chungcheong Province|North Chungcheong]]
+| 31,531
+| 81.84
+|-
+|align="left"| [[Yeongdong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|영동군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|永同郡}}</span>
+|align="left"| [[North Chungcheong Province|North Chungcheong]]
+| 46,231
+| 846.02
+|-
+|align="left"| [[Buyeo County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|부여군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|扶餘郡}}</span>
+|align="left"| [[South Chungcheong Province|South Chungcheong]]<ref>{{cite web|title=Administrative Districts|url=http://www.chungnam.net/english/ECN-FA-06.jsp?mnu_cd=ECNMENU00008&initNavi=1|publisher=South Chungcheong Province|access-date=19 March 2013}}</ref>
+| 67,584
+| 624.65
+|-
+|align="left"| [[Cheongyang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|청양군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|青陽郡}}</span>
+|align="left"| [[South Chungcheong Province|South Chungcheong]]
+| 29,755
+| 479.57
+|-
+|align="left"| [[Geumsan County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|금산군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|錦山郡}}</span>
+|align="left"| [[South Chungcheong Province|South Chungcheong]]
+| 52,952
+| 575.98
+|-
+|align="left"| [[Hongseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|홍성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|洪城郡}}</span>
+|align="left"| [[South Chungcheong Province|South Chungcheong]]
+| 82,811
+| 443.5
+|-
+|align="left"| [[Seocheon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|서천군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|舒川郡}}</span>
+|align="left"| [[South Chungcheong Province|South Chungcheong]]
+| 53,914
+| 363.40
+|-
+|align="left"| [[Taean County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|태안군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|泰安郡}}</span>
+|align="left"| [[South Chungcheong Province|South Chungcheong]]
+| 53,888
+| 504.82
+|-
+|align="left"| [[Yesan County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|예산군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|禮山郡}}</span>
+|align="left"| [[South Chungcheong Province|South Chungcheong]]
+| 77,830
+| 542.65
+|-
+|align="left"| [[Buan County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|부안군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|扶安郡}}</span>
+|align="left"| [[North Jeolla Province|North Jeolla]]
+| 50,814
+| 493.35
+|-
+|align="left"| [[Gochang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|고창군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|高敞郡}}</span>
+|align="left"| [[North Jeolla Province|North Jeolla]]
+| 53,333
+| 606.90
+|-
+|align="left"| [[Imsil County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|임실군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|任實郡}}</span>
+|align="left"| [[North Jeolla Province|North Jeolla]]
+| 23,663
+| 596.88
+|-
+|align="left"| [[Jangsu County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|장수군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|長水郡}}</span>
+|align="left"| [[North Jeolla Province|North Jeolla]]
+| 19,424
+| 533.64
+|-
+|align="left"| [[Jinan County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|진안군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|鎭安郡}}</span>
+|align="left"| [[North Jeolla Province|North Jeolla]]
+| 20,446
+| 788.94
+|-
+|align="left"| [[Muju County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|무주군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|茂朱郡}}</span>
+|align="left"| [[North Jeolla Province|North Jeolla]]
+| 21,827
+| 631.8
+|-
+|align="left"| [[Sunchang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|순창군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|淳昌郡}}</span>
+|align="left"| [[North Jeolla Province|North Jeolla]]
+| 25,241
+| 495.75
+|-
+|align="left"| [[Wanju County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|완주군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|完州郡}}</span>
+|align="left"| [[North Jeolla Province|North Jeolla]]
+| 83,408
+| 820.94
+|-
+|align="left"| [[Boseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|보성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|寶城郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 40,166
+| 663.16
+|-
+|align="left"| [[Damyang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|담양군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|潭陽郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 41,027
+| 455.09
+|-
+|align="left"| [[Gangjin County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|강진군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|康津郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 34,204
+| 495.98
+|-
+|align="left"| [[Goheung County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|고흥군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|高興郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 63,392
+| 775.5
+|-
+|align="left"| [[Gokseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|곡성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|谷城郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 27,272
+| 547.37
+|-
+|align="left"| [[Gurye County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|구례군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|求禮郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 22,419
+| 443.02
+|-
+|align="left"| [[Haenam County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|해남군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|海南郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 66,042
+| 1,013.8
+|-
+|align="left"| [[Hampyeong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|함평군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|咸平郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 30,995
+| 392.77
+|-
+|align="left"| [[Hwasun County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|화순군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|和順郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 62,219
+| 786.23
+|-
+|align="left"| [[Jangheung County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|장흥군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|長興郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 35,763
+| 617.96
+|-
+|align="left"| [[Jangseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|장성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|長城郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 38,507
+| 518.65
+|-
+|align="left"| [[Jindo County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|진도군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|珍島郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 28,565
+| 420.32
+|-
+|align="left"| [[Muan County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|무안군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|務安郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 68,462
+| 436.4
+|-
+|align="left"| [[Sinan County, South Jeolla|Sinan County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|신안군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|新安郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 33,222
+| 655.68
+|-
+|align="left"| [[Wando County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|완도군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|莞島郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 46,777
+| 391.81
+|-
+|align="left"| [[Yeongam County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|영암군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|靈巖郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 58,748
+| 544.48
+|-
+|align="left"| [[Yeonggwang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|영광군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|靈光郡}}</span>
+|align="left"| [[South Jeolla Province|South Jeolla]]
+| 48,663
+| 472.97
+|-
+|align="left"| [[Bonghwa County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|봉화군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|奉化郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]<ref>{{cite web|title=Households & Population|url=http://www.gb.go.kr/eng/page.jsp?largeCode=about&mediumCode=profile&smallCode=households&LANGCODE=English|publisher=North Gyeongsang Province|access-date=19 March 2013}}</ref>
+| 31,242
+| 1,201
+|-
+|align="left"| [[Cheongdo County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|청도군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|淸道郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 38,228
+| 696.53
+|-
+|align="left"| [[Cheongsong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|청송군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|靑松郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 24,008
+| 842.45
+|-
+|align="left"| [[Chilgok County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|칠곡군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|漆谷郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 114,246
+| 451
+|-
+|align="left"| [[Goryeong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|고령군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|高靈郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 31,817
+| 383.7
+|-
+|align="left"| [[Seongju County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|성주군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|星州郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 36,859
+| 616.28
+|-
+|align="left"| [[Uiseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|의성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|義城郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 51,247
+| 1,175.89
+|-
+|align="left"| [[Uljin County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|울진군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|蔚珍郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 47,108
+| 989.06
+|-
+|align="left"| [[Ulleung County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|울릉군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|鬱陵郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 7,764
+| 72.518
+|-
+|align="left"| [[Yecheon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|예천군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|醴泉郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 43,015
+| 660.7
+|-
+|align="left"| [[Yeongdeok County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|영덕군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|盈德郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 36,428
+| 741.05
+|-
+|align="left"| [[Yeongyang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|영양군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|英陽郡}}</span>
+|align="left"| [[North Gyeongsang Province|North Gyeongsang]]
+| 16,540
+| 815.14
+|-
+|align="left"| [[Changnyeong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|창녕군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|昌寧郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]<ref>{{cite web|title=Administrative District|url=http://english.gsnd.net/jsp/sub01/01_02_02.jsp|publisher=South Gyeongsang Province|access-date=19 March 2013|url-status=dead|archive-url=https://web.archive.org/web/20140104204553/http://english.gsnd.net/jsp/sub01/01_02_02.jsp|archive-date=4 January 2014}}</ref>
+| 55,189
+| 533.09
+|-
+|align="left"| [[Geochang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|거창군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|居昌郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 57,323
+| 804.09
+|-
+|align="left"| [[Goseong County, South Gyeongsang|Goseong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|고성군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|固城郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 51,703
+| 660.71
+|-
+|align="left"| [[Hadong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|하동군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|河東郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 41,862
+| 675.53
+|-
+|align="left"| [[Haman County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|함안군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|咸安郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 60,794
+| 417
+|-
+|align="left"| [[Hapcheon County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|합천군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|陜川郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 43,639
+| 983.42
+|-
+|align="left"| [[Hamyang County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|함양군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|咸陽郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 38,002
+| 725.03
+|-
+|align="left"| [[Namhae County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|남해군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|南海郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 60,794
+| 357
+|-
+|align="left"| [[Sancheong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|산청군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|山淸郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 31,898
+| 794.59
+|-
+|align="left"| [[Uiryeong County]]
+|align="left"| <span style="font-size:125%;">{{lang|ko|의령군}}</span>
+|align="left"| <span style="font-size:125%;">{{lang|ko|宜寧郡}}</span>
+|align="left"| [[South Gyeongsang Province|South Gyeongsang]]
+| 25,602
+| 482.95
+|}
+{{notelist}}
+
+== Dissolved counties ==
+{| class="wikitable sortable" style="text-align:left;"
+! County !! [[Hangul]] !! [[Hanja]] !! Province !! Dissolved Date !! Present Location
+|-
+|[[Goyang County]]||<span style="font-size:125%;">{{lang|ko|고양군}}</span>||<span style="font-size:125%;">{{lang|ko|高陽郡}}</span>|| Gyeonggi || 1992.2.1 || Promoted to [[Goyang]] city.
+|-
+|[[Gwangju County]]||<span style="font-size:125%;">{{lang|ko|광주군}}</span>||<span style="font-size:125%;">{{lang|ko|廣州郡}}</span>|| Gyeonggi || 2001.3.21 || Promoted to [[Gwangju, Gyeonggi|Gwangju]] city.
+|-
+|[[Yangju County]]||<span style="font-size:125%;">{{lang|ko|양주군}}</span>||<span style="font-size:125%;">{{lang|ko|楊州郡}}</span>|| Gyeonggi || 2003.10.19 || Promoted to [[Yangju]] city.
+|-
+|[[Pocheon County]]||<span style="font-size:125%;">{{lang|ko|포천군}}</span>||<span style="font-size:125%;">{{lang|ko|抱川郡}}</span>|| Gyeonggi || 2003.10.19 || Promoted to [[Pocheon]] city.
+|-
+|[[Yeoju County]]||<span style="font-size:125%;">{{lang|ko|여주군}}</span>||<span style="font-size:125%;">{{lang|ko|驪州郡}}</span>|| Gyeonggi || 2013.9.23 || Promoted to [[Yeoju]] city.
+|-
+|[[Icheon County]]||<span style="font-size:125%;">{{lang|ko|이천군}}</span>||<span style="font-size:125%;">{{lang|ko|利川郡}}</span>|| Gyeonggi || 1996.3.1 || Promoted to [[Icheon]] city.
+|-
+|[[Yongin County]]||<span style="font-size:125%;">{{lang|ko|용인군}}</span>||<span style="font-size:125%;">{{lang|ko|龍仁郡}}</span>|| Gyeonggi || 1996.3.1 || Promoted to [[Yongin]] city.
+|-
+|[[Anseong County]]||<span style="font-size:125%;">{{lang|ko|안성군}}</span>||<span style="font-size:125%;">{{lang|ko|安城郡}}</span>|| Gyeonggi || 1998.4.1 || Promoted to [[Anseong]] city.
+|-
+|[[Pyeongtaek County]]||<span style="font-size:125%;">{{lang|ko|평택군}}</span>||<span style="font-size:125%;">{{lang|ko|平澤郡}}</span>|| Gyeonggi || 1995.5.10 || Consolidated with Sungtan City and old Pyeongtaek City, promoted to [[Pyeongtaek]] city.
+|-
+|[[Suwon County]]||<span style="font-size:125%;">{{lang|ko|수원군}}</span>||<span style="font-size:125%;">{{lang|ko|水原郡}}</span>|| Gyeonggi || 1949.8.15 || Downtown of the county promoted to [[Suwon]] city, remaining part of the county renamed to '''Hwaseong County'''.
+|-
+|[[Hwaseong County]]||<span style="font-size:125%;">{{lang|ko|화성군}}</span>||<span style="font-size:125%;">{{lang|ko|華城郡}}</span>|| Gyeonggi || 2001.3.21 || Promoted to [[Hwaseong, Gyeonggi|Hwaseong]] city.
+|-
+|[[Siheung County]]||<span style="font-size:125%;">{{lang|ko|시흥군}}</span>||<span style="font-size:125%;">{{lang|ko|始興郡}}</span>|| Gyeonggi || 1989.1.1 || Promoted to [[Siheung]], [[Gunpo]] and [[Uiwang]] city.
+|-
+|[[Bucheon County]]||<span style="font-size:125%;">{{lang|ko|부천군}}</span>||<span style="font-size:125%;">{{lang|ko|富川郡}}</span>|| Gyeonggi || 1973.7.1 || Administrative divisions were annexed by [[Bucheon]] City, [[Gimpo]] County, [[Siheung]] County and [[Ongjin County, Incheon|Ongjin County]] respectively.
+|-
+|[[Gimpo County]]||<span style="font-size:125%;">{{lang|ko|김포군}}</span>||<span style="font-size:125%;">{{lang|ko|金浦郡}}</span>|| Gyeonggi || 1998.4.1 || Promoted to [[Gimpo]] city.
+|-
+|[[Paju County]]||<span style="font-size:125%;">{{lang|ko|파주군}}</span>||<span style="font-size:125%;">{{lang|ko|坡州郡}}</span>|| Gyeonggi || 1996.3.1 || Promoted to [[Paju]] city.
+|-
+|[[Jangdan County]]||<span style="font-size:125%;">{{lang|ko|장단군}}</span>||<span style="font-size:125%;">{{lang|ko|長湍郡}}</span>|| Gyeonggi || 1972.12.28 || Administrative divisions were annexed by Paju County.
+|-
+|[[Chuncheon County]]||<span style="font-size:125%;">{{lang|ko|춘천군}}</span>||<span style="font-size:125%;">{{lang|ko|春川郡}}</span>|| Gangwon || 1995.1.1 || Consolidated with old Chuncheon City, promoted to [[Chuncheon]] city.
+|-
+|[[Myeongju County]]||<span style="font-size:125%;">{{lang|ko|명주군}}</span>||<span style="font-size:125%;">{{lang|ko|溟州郡}}</span>|| Gangwon || 1995.1.1 || Consolidated with old Gangneung City, promoted to [[Gangneung]] city.
+|-
+|[[Samcheok County]]||<span style="font-size:125%;">{{lang|ko|삼척군}}</span>||<span style="font-size:125%;">{{lang|ko|三陟郡}}</span>|| Gangwon || 1995.1.1 || Consolidated with old Samcheok City, promoted to [[Samcheok]] city.
+|-
+|[[Wonju County]]||<span style="font-size:125%;">{{lang|ko|원주군}}</span>||<span style="font-size:125%;">{{lang|ko|原州郡}}</span>|| Gangwon || 1995.1.1 || Consolidated with old Wonju City, promoted to [[Wonju]] city.
+|-
+|[[Cheongwon County]]||<span style="font-size:125%;">{{lang|ko|청원군}}</span>||<span style="font-size:125%;">{{lang|ko|淸原郡}}</span>|| North Chungcheong || 2014.7.1 || Consolidated with old Cheongju City, promoted to [[Cheongju]] city.
+|-
+|[[Jungwon County]]||<span style="font-size:125%;">{{lang|ko|중원군}}</span>||<span style="font-size:125%;">{{lang|ko|中原郡}}</span>|| North Chungcheong || 1995.1.1 || Consolidated with old Chungju City, promoted to [[Chungju]] city.
+|-
+|[[Jecheon County]]||<span style="font-size:125%;">{{lang|ko|제천군}}</span>||<span style="font-size:125%;">{{lang|ko|堤川郡}}</span>|| North Chungcheong || 1995.1.1 || Consolidated with old Jecheon City, promoted to [[Jecheon]] city.
+|-
+|[[Daedeok County]]||<span style="font-size:125%;">{{lang|ko|대덕군}}</span>||<span style="font-size:125%;">{{lang|ko|大德郡}}</span>|| South Chungcheong || 1988.12.31 || Administrative divisions were annexed by [[Daejeon]] City ([[Daedeok District]]) and [[Nonsan]] County.
+|-
+|[[Yeongi County]]||<span style="font-size:125%;">{{lang|ko|연기군}}</span>||<span style="font-size:125%;">{{lang|ko|燕岐郡}}</span>|| South Chungcheong || 2012.7.1 || Dissolved, became administrative divisions under the newly established [[Sejong City]].
+|-
+|[[Gongju County]]||<span style="font-size:125%;">{{lang|ko|공주군}}</span>||<span style="font-size:125%;">{{lang|ko|公州郡}}</span>|| South Chungcheong || 1995.1.1 || Consolidated with old Gongju City, promoted to [[Gongju]] city.
+|-
+|[[Nonsan County]]||<span style="font-size:125%;">{{lang|ko|논산군}}</span>||<span style="font-size:125%;">{{lang|ko|論山郡}}</span>|| South Chungcheong || 1996.3.1 || Promoted to [[Nonsan]] city.
+|-
+|[[Boryeong County]]||<span style="font-size:125%;">{{lang|ko|보령군}}</span>||<span style="font-size:125%;">{{lang|ko|保寧郡}}</span>|| South Chungcheong || 1995.1.1 || Consolidated with Daecheon City, promoted to [[Boryeong]] city.
+|-
+|[[Seosan County]]||<span style="font-size:125%;">{{lang|ko|서산군}}</span>||<span style="font-size:125%;">{{lang|ko|瑞山郡}}</span>|| South Chungcheong || 1995.1.1 || Consolidated with old Seosan City, promoted to [[Seosan]] city.
+|-
+|[[Dangjin County]]||<span style="font-size:125%;">{{lang|ko|당진군}}</span>||<span style="font-size:125%;">{{lang|ko|唐津郡}}</span>|| South Chungcheong || 2012.1.1 || Promoted to [[Dangjin]] city.
+|-
+|[[Asan County]]||<span style="font-size:125%;">{{lang|ko|아산군}}</span>||<span style="font-size:125%;">{{lang|ko|牙山郡}}</span>|| South Chungcheong || 1995.1.1 || Consolidated with Onyang City, promoted to [[Asan]] city.
+|-
+|[[Cheonan County]]||<span style="font-size:125%;">{{lang|ko|천안군}}</span>||<span style="font-size:125%;">{{lang|ko|天安郡}}</span>|| South Chungcheong || 1995.5.10 || Consolidated with old Cheonan City, promoted to [[Cheonan]] city.
+|-
+|[[Namwon County]]||<span style="font-size:125%;">{{lang|ko|남원군}}</span>||<span style="font-size:125%;">{{lang|ko|南原郡}}</span>|| North Jeolla || 1995.1.1 || Consolidated with old Namwon City, promoted to [[Namwon]] city.
+|-
+|[[Jeongeup County]]||<span style="font-size:125%;">{{lang|ko|정읍군}}</span>||<span style="font-size:125%;">{{lang|ko|井邑郡}}</span>|| North Jeolla || 1995.1.1 || Consolidated with Jeongju City, promoted to [[Jeongeup]] city.
+|-
+|[[Gimje County]]||<span style="font-size:125%;">{{lang|ko|김제군}}</span>||<span style="font-size:125%;">{{lang|ko|金堤郡}}</span>|| North Jeolla || 1995.1.1 || Consolidated with old Gimje City, promoted to [[Gimje]] city.
+|-
+|[[Okgu County]]||<span style="font-size:125%;">{{lang|ko|옥구군}}</span>||<span style="font-size:125%;">{{lang|ko|沃溝郡}}</span>|| North Jeolla || 1995.1.1 || Consolidated with old Gunsan City, promoted to [[Gunsan]] city.
+|-
+|[[Iksan County]]||<span style="font-size:125%;">{{lang|ko|익산군}}</span>||<span style="font-size:125%;">{{lang|ko|益山郡}}</span>|| North Jeolla || 1995.5.10 || Consolidated with Iri City, promoted to [[Iksan]] city.
+|-
+|[[Gwangsan County]]||<span style="font-size:125%;">{{lang|ko|광산군}}</span>||<span style="font-size:125%;">{{lang|ko|光山郡}}</span>|| South Jeolla || 1988.1.1 || Consolidated with [[Gwangju]] City, became [[Gwangsan District]] under Gwangju.
+|-
+|[[Gwangyang County]]||<span style="font-size:125%;">{{lang|ko|광양군}}</span>||<span style="font-size:125%;">{{lang|ko|光陽郡}}</span>|| South Jeolla || 1995.1.1 || Consolidated with Donggwangyang City, promoted to [[Gwangyang]] city.
+|-
+|[[Yeosu County]]||<span style="font-size:125%;">{{lang|ko|여수군}}</span>||<span style="font-size:125%;">{{lang|ko|麗水郡}}</span>|| South Jeolla || rowspan=2|1998.4.1 || rowspan=2|Consolidation of Yeosu County, Yeocheon County and old Yeosu City, promoted to [[Yeosu]] city.
+|-
+|[[Yeocheon County]]||<span style="font-size:125%;">{{lang|ko|여천군}}</span>||<span style="font-size:125%;">{{lang|ko|麗川郡}}</span>|| South Jeolla
+|-
+|[[Seungju County]]||<span style="font-size:125%;">{{lang|ko|승주군}}</span>||<span style="font-size:125%;">{{lang|ko|昇州郡}}</span>|| South Jeolla || 1995.1.1 || Consolidated with old Suncheon City, promoted to [[Suncheon]] city.
+|-
+|[[Naju County]]||<span style="font-size:125%;">{{lang|ko|나주군}}</span>||<span style="font-size:125%;">{{lang|ko|羅州郡}}</span>|| South Jeolla || 1995.1.1 || Consolidated with old Naju City, promoted to [[Naju]] city.
+|-
+|[[Andong County]]||<span style="font-size:125%;">{{lang|ko|안동군}}</span>||<span style="font-size:125%;">{{lang|ko|安東郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Andong City, promoted to [[Andong]] city.
+|-
+|[[Yeongil County]]||<span style="font-size:125%;">{{lang|ko|영일군}}</span>||<span style="font-size:125%;">{{lang|ko|迎日郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Pohang City, promoted to [[Pohang]] city.
+|-
+|[[Gyeongju County]]||<span style="font-size:125%;">{{lang|ko|경주군}}</span>||<span style="font-size:125%;">{{lang|ko|慶州郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Gyeongju City, promoted to [[Gyeongju]] city.
+|-
+|[[Yeongcheon County]]||<span style="font-size:125%;">{{lang|ko|영천군}}</span>||<span style="font-size:125%;">{{lang|ko|永川郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Yeongcheon City, promoted to [[Yeongcheon]] city.
+|-
+|[[Gyeongsan County]]||<span style="font-size:125%;">{{lang|ko|경산군}}</span>||<span style="font-size:125%;">{{lang|ko|慶山郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Gyeongsan City, promoted to [[Gyeongsan]] city.
+|-
+|[[Geumneung County]]||<span style="font-size:125%;">{{lang|ko|금릉군}}</span>||<span style="font-size:125%;">{{lang|ko|金陵郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Gimcheon City, promoted to [[Gimcheon]] city.
+|-
+|[[Seonsan County]]||<span style="font-size:125%;">{{lang|ko|선산군}}</span>||<span style="font-size:125%;">{{lang|ko|善山郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Gumi City, promoted to [[Gumi, North Gyeongsang|Gumi]] city.
+|-
+|[[Sangju County]]||<span style="font-size:125%;">{{lang|ko|상주군}}</span>||<span style="font-size:125%;">{{lang|ko|尚州郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Sangju City, promoted to [[Sangju]] city.
+|-
+|[[Mungyeong County]]||<span style="font-size:125%;">{{lang|ko|문경군}}</span>||<span style="font-size:125%;">{{lang|ko|聞慶郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with [[Jeomchon]] City, promoted to [[Mungyeong]] city.
+|-
+|[[Yeongpoong County]]||<span style="font-size:125%;">{{lang|ko|영풍군}}</span>||<span style="font-size:125%;">{{lang|ko|榮豊郡}}</span>|| North Gyeongsang || 1995.1.1 || Consolidated with old Yeongju City, promoted to [[Yeongju]] city.
+|-
+|[[Jinju|Jinyang County]]||<span style="font-size:125%;">{{lang|ko|진양군}}</span>||<span style="font-size:125%;">{{lang|ko|晋陽郡}}</span>|| South Gyeongsang || 1995.1.1 || Consolidated with old Jinju City, promoted to [[Jinju]] city.
+|-
+|[[Miryang County]]||<span style="font-size:125%;">{{lang|ko|밀양군}}</span>||<span style="font-size:125%;">{{lang|ko|密陽郡}}</span>|| South Gyeongsang || 1995.1.1 || Consolidated with old Miryang City, promoted to [[Miryang]] city.
+|-
+|[[Yangsan County]]||<span style="font-size:125%;">{{lang|ko|양산군}}</span>||<span style="font-size:125%;">{{lang|ko|梁山郡}}</span>|| South Gyeongsang || 1996.3.1 || Promoted to [[Yangsan]] city.
+|-
+|[[Gimhae County]]||<span style="font-size:125%;">{{lang|ko|김해군}}</span>||<span style="font-size:125%;">{{lang|ko|金海郡}}</span>|| South Gyeongsang || 1995.5.10 || Consolidated with old Gimhae City, promoted to [[Gimhae]] city.
+|-
+|[[Changwon County]]||<span style="font-size:125%;">{{lang|ko|창원군}}</span>||<span style="font-size:125%;">{{lang|ko|昌原郡}}</span>|| South Gyeongsang || 1995.1.1 || Administrative divisions were annexed by [[Changwon]] and [[Masan]] City.
+|-
+|[[Tongyeong County]]||<span style="font-size:125%;">{{lang|ko|통영군}}</span>||<span style="font-size:125%;">{{lang|ko|統營郡}}</span>|| South Gyeongsang || 1995.1.1 || Consolidated with Chungmu City, promoted to [[Tongyeong]] city.
+|-
+|[[Sacheon County]]||<span style="font-size:125%;">{{lang|ko|사천군}}</span>||<span style="font-size:125%;">{{lang|ko|泗川郡}}</span>|| South Gyeongsang || 1995.5.10 || Consolidated with Samcheonpo City, promoted to [[Sacheon]] city.
+|-
+|[[Bukjeju County]]||<span style="font-size:125%;">{{lang|ko|북제주군}}</span>||<span style="font-size:125%;">{{lang|ko|北済州郡}}</span>|| Jeju || 2006.7.1 || Consolidated into [[Jeju City]].
+|-
+|[[Namjeju County]]||<span style="font-size:125%;">{{lang|ko|남제주군}}</span>||<span style="font-size:125%;">{{lang|ko|南濟州郡}}</span>|| Jeju || 2006.7.1 || Consolidated into [[Seogwipo]] City.
+|}
+
+;1946
+* [[Cheongju County]]
+* [[Chuncheon County]]
+* [[Yeongpyeong County]]
+;1949
+* [[Yeosu County]]
+;1952
+* [[Gangneung County]]
+* [[Gyeongju County]]
+* [[Wonju County]]
+;1956
+* [[Chungju County]]
+;1963
+* [[Cheongan County]]
+;1973
+* [[Bucheong County]]
+* [[Dongrae County]]
+;1980
+* [[Jecheong County]]
+;1988
+* [[Gwangsan County]]
+;1989
+* [[Chunseong County]]
+* [[Daedeok County]]
+* [[Siheung County]]
+* [[Wolseong County]]
+* [[Wonseong County]]
+;1992
+* [[Goyang County]]
+;1995
+* [[Asan County]]
+* [[Boryeong County]]
+* [[Changwon County]]
+* [[Cheonan County]]
+* [[Chuncheon County]]
+* [[Geoje County]]
+* [[Geumreung County]]
+* [[Gimhae County]]
+* [[Gimje County]]
+* [[Gongju County]]
+* [[Gwangyang County]]
+* [[Gyeongju County]]
+* [[Gyeongsan County]]
+* [[Iksan County]]
+* [[Jecheon County]]
+* [[Jeongeup County]]
+* [[Jinyang County]] annexed by [[Jinju]]
+* [[Jungwon County]] annexed by [[Chungju]]
+* [[Miryang County]]
+* [[Mungyeong County]]
+* [[Myeongju County]] annexed by [[Gangneung]]
+* [[Naju County]]
+* [[Namwon County]]
+* [[Namyangju County]]
+* [[Okgu County]] annexed by [[Gunsan]]
+* [[Pyeongtaek County]]
+* [[Sacheon County]]
+* [[Samcheok County]]
+* [[Sangju County]]
+* [[Seonsan County]] annexed by [[Gumi, North Gyeongsang|Gumi]]
+* [[Seosan County]]
+* [[Seungju County]] annexed by [[Suncheon]]
+* [[Tongyeong County]]
+* [[Uichang County]]
+* [[Wonju County]]
+* [[Yeongcheon County]]
+* [[Yeongil County]] annexed by [[Pohang]]
+* [[Yeongpung County]] annexed by [[Yeongju]]
+;1996
+* [[Icheon County]]
+* [[Nonsan County]]
+* [[Paju County]]
+* [[Yangsan County]]
+* [[Yongin County]]
+;1998
+* [[Anseong County]]
+* [[Gimpo County]]
+* [[Yeocheon County]] annexed by [[Yeosu]]
+;2001
+* [[Gwangju County]]
+* [[Hwaseong County]]
+;2003
+* [[Pocheon County]]
+* [[Yangju County]]
+;2006
+* [[Bukjeju County]] annexed by [[Jeju City|Jeju]]
+* [[Namjeju County]] annexed by [[Seogwipo]]
+;2011
+* [[Dangjin|Dangjin County]]
+;2012
+* [[Yeongi County]] annexed by [[Sejong City|Sejong]]
+;2013
+* [[Yeoju|Yeoju County]] promoted into a city
+;2014
+* [[Cheongwon County]] annexed by [[Cheongju]]
+
+==See also==
+* [[List of cities in South Korea]]
+
+==References==
+{{reflist}}
+* {{cite web|url=http://www.citypopulation.de/php/southkorea-admin.php|title=South Korea Administrative Districts|publisher=CityPopulation.de|access-date=2013-03-14}}
+
+[[Category:Counties of South Korea|*]]
+[[Category:Lists of subdivisions of South Korea|Counties]]
