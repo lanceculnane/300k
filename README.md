@@ -1,0 +1,44 @@
+# The 300K Rule
+
+Town and city size versus population growth in four countries that are already shrinking: **Japan, South Korea, Italy and Russia**.
+
+**Main finding (preliminary).** After each country's population peak, municipalities under ~100k shrink in all four countries, and the median place keeps losing ground relative to its own country up to roughly 300k. Above ~300k, places are on average at break-even or growing. The smaller the place, the faster it shrinks: a stable "Matthew effect" (Gibrat's law fails in every country and period). The break-even size is not fixed. It rises as national growth falls (Japan: ~10k in the early 1980s, ~100k in 2005–10, ~400–600k in 2010–20). Being within ~30 km of a 1M+ city lifts growth at every size.
+
+Status: working data and figures for paper 1 (SocArXiv preprint in preparation). Numbers may change as the data is cleaned further.
+
+## Contents
+| Folder | What's in it |
+|---|---|
+| `data/processed/` | Analysis-ready tables. `MASTER_population_long.csv.gz` = one row per unit-year, all countries. `growth_windows_municipal.csv` = growth per municipality per window. Threshold, slope, distance and bucket tables behind every figure. |
+| `data/clean/` | Parsed per-source tables (Japan census 1980–2020 + 1 km mesh 2000–2020, Italy 1982–2025, Korea 2008–2025, Russia). |
+| `figures/paper1/` | Five main figures for paper 1. |
+| `figures/supplementary/` | Supporting figures. |
+| `scripts/` | Python code used to parse sources and build every table and figure. |
+| `docs/` | `FINDINGS.md` (key numbers and caveats), `SOURCES.md` (raw data links). |
+
+## Data sources
+- **Japan:** Census time series by municipality (e-Stat), 1980–2020; census 1 km mesh 2000–2020 (merger-proof).
+- **South Korea:** Ministry of the Interior and Safety resident registration, si/gun/gu, 2008–2025.
+- **Italy:** ISTAT reconstructed and current population by comune, 1982–2025; ISTAT boundaries.
+- **Russia:** Rosstat census and estimates for all 174 cities over 100k (via Russian Wikipedia's compiled table), plus Wikidata census values for smaller towns.
+- Coordinates: Wikidata, ISTAT. Full links in `docs/SOURCES.md`.
+
+Raw downloads (~3.8 GB) are not included. Rebuilding from scratch requires re-downloading them to `raw/` (see `docs/SOURCES.md`).
+
+## Key definitions
+- **Growth** = compound annual growth rate between two dates. **Relative growth** = a unit's growth minus its country's population-weighted growth over the same window.
+- **Post-peak windows:** Japan 2010–20 (peak 2010), Korea 2019–25 (peak 2019), Italy 2014–25 (peak 2014), Russia 2010–21 (national peak 1993).
+- **Units:** municipalities as officially defined. Tokyo's 23 wards, designated-city wards and Korea's metropolitan-city districts are combined into their cities. Japan merger steps (>4%/yr in a 5-year step) are excluded per window.
+
+## Known caveats
+- Russian small-town data (Wikidata) is incomplete; Russia 2021–25 compares census with estimates.
+- Korean data is resident registration, not census, and starts in 2008.
+- The EU GHSL global population grid was tested and found unsuitable for growth-by-size (single census input, regional back-casting).
+
+## License
+Data and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT (see `LICENSE`). Underlying source data remain subject to their providers' terms.
+
+**Exception (share-alike):** the Russian 100k+ city table (`data/clean/russia_100k_cities_census_1897_2025.csv`) and the Russian 100k+ city rows in `MASTER_population_long.csv.gz` (unit_id starting `RU100K:`) are derived from Russian Wikipedia's list of Russian cities with over 100,000 people and are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), attribution: Wikipedia contributors (underlying figures from Rosstat). Wikidata-derived values are CC0.
+
+## Citation
+Culnane, L. (2026). *The 300K Rule* (data and code, version 0.1). See `CITATION.cff`.
