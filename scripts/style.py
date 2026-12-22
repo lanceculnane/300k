@@ -1,6 +1,6 @@
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-COL={'Japan':'#257de0','Korea':'#f2a600','Italy':'#00b894','Russia':'#e4572e','Combined':'#191919'}
+COL={'Japan':'#e4572e','Korea':'#f2a600','Italy':'#00b894','Russia':'#257de0','Combined':'#191919'}
 MK={'Japan':'o','Italy':'s','Russia':'^','Korea':'D','Combined':'o'}
 plt.rcParams.update({'font.size':10,'axes.edgecolor':'#bbbbbb','axes.labelcolor':'#666666','xtick.color':'#666666','ytick.color':'#666666',
  'axes.grid':True,'grid.color':'#e7e7e7','grid.linewidth':0.6,'axes.spines.top':False,'axes.spines.right':False,'lines.linewidth':2,

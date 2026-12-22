@@ -4,8 +4,8 @@ C=pd.read_csv('clean/japan_mesh_clusters_thr300.csv'); Mu=pd.read_csv('master/gr
 fig,axs=plt.subplots(1,2,figsize=(14,5.2),sharey=True)
 for ax,(a,b) in zip(axs,[(2000,2020),(2010,2020)]):
     d=C[C[f'pop{a}']>=500].copy(); d['cagr']=((d[f'pop{b}']/d[f'pop{a}'])**(1/(b-a))-1)*100
-    ax.scatter(d[f'pop{a}'],d.cagr.clip(-6,4),s=5,alpha=.2,color='#257de0',edgecolors='none')
-    l=lowess(d.cagr,np.log10(d[f'pop{a}']),frac=.3); ax.plot(10**l[:,0],l[:,1],color='#257de0',lw=2.5,label=f'1 km census-grid settlements (n={len(d):,})')
+    ax.scatter(d[f'pop{a}'],d.cagr.clip(-6,4),s=5,alpha=.2,color=COL['Japan'],edgecolors='none')
+    l=lowess(d.cagr,np.log10(d[f'pop{a}']),frac=.3); ax.plot(10**l[:,0],l[:,1],color=COL['Japan'],lw=2.5,label=f'1 km census-grid settlements (n={len(d):,})')
     m=Mu[(Mu.country=='Japan')&(Mu.y0==a)&(Mu.y1==b)]; l2=lowess(m.cagr*100,np.log10(m.pop0),frac=.3)
     ax.plot(10**l2[:,0],l2[:,1],color='#191919',lw=2,ls='--',label=f'Municipalities (n={len(m):,})')
     ax.axhline(0,color='#191919',lw=.8); ax.axvline(1e5,color='#666666',ls=':'); ax.set_xscale('log'); ax.set_ylim(-6,4)

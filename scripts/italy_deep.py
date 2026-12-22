@@ -15,7 +15,7 @@ print('R2 size only',round(m1.rsquared,3),' full',round(m2.rsquared,3)); print(m
 # fig: lowess by distance tercile
 fig,axs=plt.subplots(1,2,figsize=(14,5),sharey=True)
 d['dband']=pd.cut(d.dist_250k_km,[-1,30,80,1e4],labels=['<30 km from a 250k+ city','30–80 km','>80 km (remote)'])
-cols=['#257de0','#f47230','#00b894']
+cols=['#3b1f6b','#7d62b8','#c4b5e6']
 for (lab,g),cc in zip(d.groupby('dband',observed=True),cols):
     l=lowess(g.cagr,g.lsize,frac=0.4); axs[0].plot(10**l[:,0],l[:,1],color=cc,label=f'{lab} (n={len(g):,})')
 axs[0].axhline(0,color='#191919',lw=.8); axs[0].axvline(1e5,color='#666666',ls=':'); axs[0].set_xscale('log'); axs[0].legend(fontsize=8,loc='lower right')

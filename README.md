@@ -2,9 +2,9 @@
 
 Town and city size versus population growth in four countries that are already shrinking: **Japan, South Korea, Italy and Russia**.
 
-**Main finding (preliminary).** After each country's population peak, municipalities under ~100k shrink in all four countries, and the median place keeps losing ground relative to its own country up to roughly 300k. Above ~300k, places are on average at break-even or growing. The smaller the place, the faster it shrinks: a stable "Matthew effect" (Gibrat's law fails in every country and period). The break-even size is not fixed. It rises as national growth falls (Japan: ~10k in the early 1980s, ~100k in 2005–10, ~400–600k in 2010–20). Being within ~30 km of a 1M+ city lifts growth at every size.
+**Main finding (preliminary).** After each country's population peak, municipalities under ~100k shrink in all four countries, and the median place keeps losing ground relative to its own country up to roughly 300k. Above ~300k, places are on average at break-even or growing. The smaller the place, the faster it shrinks: a stable "Matthew effect" (Gibrat's law fails in every country and period). The break-even size is not fixed. It rises as national growth falls (Japan: ~10k in the early 1980s, ~100k in 2005–10, ~400–600k in 2010–20). The break-even size tracks national growth closely (Spearman ρ = −0.78 across 48 windows). For a given size, places farther from a 1M+ city grow more slowly in all four countries.
 
-Status: working data and figures for paper 1 (SocArXiv preprint in preparation). Numbers may change as the data is cleaned further.
+Status: working data and figures for paper 1 (SocArXiv preprint in preparation). This repository is the most complete version: all data, exploratory figures and code. The SocArXiv preprint carries a selection, and any journal version will be shorter still. Numbers may change as the data is cleaned further.
 
 ## Contents
 | Folder | What's in it |
@@ -12,10 +12,19 @@ Status: working data and figures for paper 1 (SocArXiv preprint in preparation).
 | `data/processed/` | Analysis-ready tables. `MASTER_population_long.csv.gz` = one row per unit-year, all countries. `growth_windows_municipal.csv` = growth per municipality per window. Threshold, slope, distance and bucket tables behind every figure. |
 | `data/raw/` | Original downloads (large ISTAT archives split into parts; see `data/raw/README.md`). GHSL grids not included. |
 | `data/clean/` | Parsed per-source tables (Japan census 1980–2020 + 1 km mesh 2000–2020, Italy 1982–2025, Korea 2008–2025, Russia). |
-| `figures/paper1/` | Five main figures for paper 1. |
+| `figures/paper1/` | Six main figures for paper 1. |
 | `figures/supplementary/` | Supporting figures. |
-| `scripts/` | Python code used to parse sources and build every table and figure. |
-| `docs/` | `FINDINGS.md` (key numbers and caveats), `SOURCES.md` (raw data links). |
+| `scripts/` | Python code used to parse sources and build every table and figure. `paper1_fig1.py`–`paper1_fig6.py` build the six main figures. |
+| `docs/` | `FINDINGS.md` (key numbers and caveats), `SOURCES.md` (raw data links), `300K_rule_chart_book.pdf` (all figures with notes). |
+
+## Reproduce the paper 1 figures
+```bash
+pip install -r requirements.txt
+bash scripts/setup_workdir.sh      # builds work/ with copies of data/ in the layout the scripts expect
+cd work
+python3 scripts/paper1_fig1.py     # ...through paper1_fig6.py; output in work/figs/
+```
+Tested on Python 3.13; the rebuilt figures match `figures/paper1/` pixel for pixel.
 
 ## Data sources
 - **Japan:** Census time series by municipality (e-Stat), 1980–2020; census 1 km mesh 2000–2020 (merger-proof).
@@ -34,6 +43,7 @@ Original downloads are in `data/raw/` (~320 MB) except the GHSL grids (~3.3 GB, 
 ## Known caveats
 - Russian small-town data (Wikidata) is incomplete; Russia 2021–25 compares census with estimates.
 - Korean data is resident registration, not census, and starts in 2008.
+- Russia's 2021 national total excludes Crimea and Sevastopol so growth is measured on the same territory as 2010.
 - The EU GHSL global population grid was tested and found unsuitable for growth-by-size (single census input, regional back-casting).
 
 ## License

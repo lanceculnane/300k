@@ -3,7 +3,7 @@ from statsmodels.nonparametric.smoothers_lowess import lowess
 # 17 age structure vs size, Japan 2020 & Italy 2025
 j=pd.read_csv('clean/japan_units.csv'); j=j[j.year==2020]; it=pd.read_csv('clean/italy_comuni_2002_2025.csv',dtype={'code':str}); it=it[it.year==2025]
 fig,axs=plt.subplots(1,2,figsize=(14,5))
-for c,d,col in [('Japan 2020',j,'#257de0'),('Italy 2025',it,'#00b894')]:
+for c,d,col in [('Japan 2020',j,COL['Japan']),('Italy 2025',it,'#00b894')]:
     d=d[d['pop']>0]; s65=d.p65/d['pop']*100; s14=d.p0_14/d['pop']*100; lx=np.log10(d['pop'])
     for ax,y,lab in [(axs[0],s65,'% aged 65+'),(axs[1],s14,'% aged 0–14')]:
         ax.scatter(d['pop'],y,s=3,alpha=.15,color=col,edgecolors='none'); l=lowess(y,lx,frac=.3); ax.plot(10**l[:,0],l[:,1],color=col,lw=2.5,label=c); ax.set_ylabel(lab)

@@ -6,7 +6,7 @@ big=C[C.pop2020>=1e6][['lat','lon']].values
 la=np.radians(C.lat.values)[:,None]; lo=np.radians(C.lon.values)[:,None]
 d=6371*np.arccos(np.clip(np.sin(la)*np.sin(np.radians(big[:,0]))[None]+np.cos(la)*np.cos(np.radians(big[:,0]))[None]*np.cos(lo-np.radians(big[:,1])[None]),-1,1)).min(1)
 C['dist']=d; C['band']=pd.cut(C.dist,[-1,30,80,1e4],labels=['<30 km from a 1M+ city','30–80 km','>80 km'])
-fig,ax=plt.subplots(figsize=(9,5.5)); cols=['#257de0','#f47230','#00b894']
+fig,ax=plt.subplots(figsize=(9,5.5)); cols=['#3b1f6b','#7d62b8','#c4b5e6']
 for (b,g),c in zip(C.groupby('band',observed=True),cols):
     l=lowess(g.cagr,np.log10(g.pop2010),frac=.4); ax.plot(10**l[:,0],l[:,1],color=c,lw=2.5,label=f'{b} (n={len(g):,})')
 ax.axhline(0,color='#191919',lw=.8); ax.axvline(1e5,color='#666666',ls=':'); ax.set_xscale('log'); ax.legend(fontsize=8,loc='lower right')

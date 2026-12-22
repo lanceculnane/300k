@@ -11,7 +11,7 @@ for i,(c,(a,b)) in enumerate(S.items()):
     hl=np.where(med<0,np.log(2)/-np.log1p(med),np.nan)
     ax.bar(x+(i-1.5)*wd,hl,wd*0.92,color=COL[c],label=c)
     for xi,h in zip(x+(i-1.5)*wd,hl):
-        if np.isfinite(h): ax.text(xi,h+3,f'{h:.0f}',ha='center',fontsize=7,color='#191919')
+        if np.isfinite(h) and h<390: ax.text(xi,h+3,f'{h:.0f}',ha='center',fontsize=7,color='#191919')
     for k,h,m in zip(LB,hl,med): rows.append(dict(country=c,bucket=k,median_cagr_pct=m*100,half_life_years=h))
 ax.set_xticks(x); ax.set_xticklabels(LB); ax.set_ylabel('Years to halve at current median rate'); ax.set_ylim(0,400)
 ax.set_title('Implied half-life by municipality size (latest decade; blank = median not shrinking)',loc='left'); ax.legend()
@@ -27,7 +27,7 @@ pairs=[(1959,1970),(1970,1979),(1979,1989),(1989,2002),(2002,2010),(2010,2021)]
 for i,(a,bb) in enumerate(pairs):
     ok=R[a].notna()&R[bb].notna()&(R[a]>0); g=((R.loc[ok,bb]/R.loc[ok,a])**(1/(bb-a))-1)*100; g=g[g.abs()<8]
     lx=np.log10(R.loc[g.index,a]); l=lowess(g,lx,frac=.35)
-    axs[0].plot(10**l[:,0],l[:,1],color=plt.cm.Oranges(0.35+0.65*i/5),lw=2,label=f'{a}–{bb} (n={len(g)})')
+    axs[0].plot(10**l[:,0],l[:,1],color=plt.cm.Blues(0.35+0.65*i/5),lw=2,label=f'{a}–{bb} (n={len(g)})')
     idx=np.where((l[:-1,1]<0)&(l[1:,1]>=0))[0]; out.append(dict(period=f'{a}–{bb}',mid=(a+bb)/2,zero=10**l[idx[-1],0] if len(idx) else (np.nan if (l[:,1]<0).all() else 0),all_neg=(l[:,1]<0).all(),all_pos=(l[:,1]>0).all()))
 axs[0].axhline(0,color='#191919',lw=.8); axs[0].set_xscale('log'); axs[0].legend(fontsize=8); axs[0].set_xlabel('Town/city population at start'); axs[0].set_ylabel('Smoothed growth, %/yr')
 axs[0].set_title('Russia: towns & cities, census to census 1959–2021',loc='left'); axs[0].set_xticks([1e3,1e4,1e5,1e6,1e7]); axs[0].set_xticklabels(['1k','10k','100k','1M','10M'])
