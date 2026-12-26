@@ -9,6 +9,27 @@ Town and city size versus population growth in four countries that are already s
 ![Figure 3: post-peak growth by size, four countries combined](figures/paper1/fig3_combined_staircase_postpeak.png)
 *Figure 3 of the paper: median growth relative to each country's national rate (left) and share of places shrinking (right), by size, in the decade after each country's population peak.*
 
+## Key figures
+
+**Every country, size class by size class (Figure 2).** Median growth by municipality size after each country's population peak, in ~5-year and ~10-year windows, absolute (top) and relative to each country's national rate (bottom). Small places shrink fastest in all four countries.
+
+![Figure 2: growth by size in four countries, post-peak](figures/paper1/fig2_growth_by_size_postpeak.png)
+
+**The break-even size moves (Figure 4).** Left: the town size above which places stop shrinking, over time. Right: the same against the whole country's growth; each point is one country in one window. When the country grows, even small towns can grow; when it shrinks, only big places hold steady.
+
+![Figure 4: break-even size over time and against whole-country growth](figures/paper1/fig4_moving_threshold_4_countries.png)
+
+## Where to go
+
+| If you want to... | Go to |
+|---|---|
+| Read the paper | [Web version](paper/Rule_of_300k_paper1.md) · [PDF](paper/Rule_of_300k_paper1_GitHub_draft_v0.1.pdf) |
+| See every chart with short notes | [`docs/300k_rule_chart_book.pdf`](docs/300k_rule_chart_book.pdf) |
+| Get the key numbers and caveats fast | [`docs/FINDINGS.md`](docs/FINDINGS.md) |
+| Use the data | [`data/processed/`](data/processed/) (start with `growth_windows_municipal.csv`) |
+| Rebuild the figures | [Reproduce the paper 1 figures](#reproduce-the-paper-1-figures) below |
+| Check a data source | [`docs/SOURCES.md`](docs/SOURCES.md) |
+
 Status: paper 1 is posted here as a GitHub working-paper draft (v0.1, December 2026); a shorter SocArXiv preprint is in preparation. This repository is the most complete version: all data, exploratory figures and code. The SocArXiv preprint carries a selection, and any journal version will be shorter still. Numbers may change as the data is cleaned further.
 
 ## Contents
