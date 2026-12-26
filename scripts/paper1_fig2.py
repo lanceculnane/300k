@@ -25,7 +25,7 @@ for j,(wn,S) in enumerate(W.items()):
             ax.plot([LB.index(k) for k in m.index],m*100,color='#191919',lw=2.6,ls='--')
         ax.axhline(0,color='#191919',lw=.8)
         ax.axvline(5.5,color='#666666',lw=1.2,ls=':'); 
-        if i==0: ax.text(5.55,ax.get_ylim()[0] if False else 0.55,'300K',fontsize=9,color='#444444',va='bottom')
+        if i==0: ax.text(5.55,ax.get_ylim()[0] if False else 0.55,'300k',fontsize=9,color='#444444',va='bottom')
         ax.set_xticks(range(len(LB))); ax.set_xticklabels(LB,rotation=35,ha='right')
         win=', '.join(f'{c[:2] if c!="Korea" else "KR"} {a}–{str(b)[2:]}' for c,(a,b) in S.items()).replace('Ja','JP').replace('It','IT').replace('Ru','RU')
         letter='ABCD'[i*2+j]
@@ -33,7 +33,7 @@ for j,(wn,S) in enumerate(W.items()):
         ax.text(0,1.015,win,transform=ax.transAxes,fontsize=8.5,color='#666666')
         if i==1: ax.set_xlabel('Municipality population at start of window')
 axs[0,0].set_ylabel('Median growth, %/yr'); axs[1,0].set_ylabel('Median growth minus national, %/yr')
-for ax in axs[1]: ax.text(5.55,ax.get_ylim()[1]*0.85,'300K',fontsize=9,color='#444444')
+for ax in axs[1]: ax.text(5.55,ax.get_ylim()[1]*0.85,'300k',fontsize=9,color='#444444')
 h=[Line2D([],[],color=COL[c],marker=MK[c],lw=2,ms=6.5,label=c) for c in ['Japan','Korea','Italy','Russia']]+[Line2D([],[],color='#191919',lw=2.6,ls='--',label='Average of the four countries (relative panels)')]
 fig.legend(handles=h,loc='lower center',ncol=5,frameon=False,fontsize=9.5,bbox_to_anchor=(0.5,-0.02))
 fig.tight_layout(rect=(0,0.04,1,1))

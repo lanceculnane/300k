@@ -30,7 +30,7 @@ for k,(ax,c) in enumerate(zip(axs.flat,['Japan','Korea','Italy','Russia'])):
     ax.text(0,1.02,f'Per 10× farther from a 1M+ city: {r.dist_coef:+.2f} %/yr (SE {r.dist_se:.2f}){star} · {len(big)} cities ≥1M'.replace('-','−').replace('+','+'),transform=ax.transAxes,fontsize=8.3,color='#666666')
     if k in (2,3): ax.set_xlabel('Municipality population at start of window')
     if k in (0,2): ax.set_ylabel('Growth minus national, %/yr (smoothed)')
-for ax in axs[0]: ax.text(3e5*1.1,1.4,'300K',fontsize=8.5,color='#444444')
+for ax in axs[0]: ax.text(3e5*1.1,1.4,'300k',fontsize=8.5,color='#444444')
 pd.DataFrame(rows).to_csv('master/paper1_fig6_data.csv',index=False)
 h=[Line2D([],[],color=col,lw=2.6,label=f'{lab} from nearest 1M+ city') for (lo,hi,lab),col in zip(B,SH)]+[Line2D([],[],color='#191919',marker='x',lw=0,ms=7,label='1M+ cities themselves'),Line2D([],[],color='#999999',lw=2,ls='--',label='dashed: n < 30')]
 fig.legend(handles=h,loc='lower center',ncol=5,frameon=False,fontsize=9.5,bbox_to_anchor=(0.5,-0.01))

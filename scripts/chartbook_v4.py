@@ -2,10 +2,10 @@ import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt, matplotlib.image as mpimg, textwrap, json
 from matplotlib.backends.backend_pdf import PdfPages
 secs=json.load(open('reports/chart_notes_v4.json'))
-with PdfPages('reports/300K_rule_chart_book.pdf') as pdf:
-    f=plt.figure(figsize=(11,8.5)); f.text(.06,.9,'The 300K Rule: chart book v4',fontsize=22,weight='bold')
-    f.text(.06,.86,'Post-peak focus. Japan, Korea, Italy, Russia. Preliminary, not peer-reviewed. 12 Dec 2026.  P1 = look first.',fontsize=10.5,color='#666666')
-    f.text(.06,.83,'Colors: Japan blue · Korea yellow · Italy green · Russia orange',fontsize=10.5,color='#666666')
+with PdfPages('reports/300k_rule_chart_book.pdf') as pdf:
+    f=plt.figure(figsize=(11,8.5)); f.text(.06,.9,'The Rule of 300k: chart book v4',fontsize=22,weight='bold')
+    f.text(.06,.86,'Post-peak focus. Japan, Korea, Italy, Russia. Preliminary, not peer-reviewed. Updated 21 Dec 2026.  P1 = look first.',fontsize=10.5,color='#666666')
+    f.text(.06,.83,'Colors: Japan red · Korea yellow · Italy green · Russia blue (flag colors)',fontsize=10.5,color='#666666')
     y=.78; n=1
     for s in secs:
         f.text(.06,y,s['section'],fontsize=11,weight='bold'); y-=.03

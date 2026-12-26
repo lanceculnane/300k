@@ -24,6 +24,11 @@ for ax,(c,(a,b)) in zip(axs.flat,S.items()):
     bp=ax.boxplot([data[i] for i in pos],positions=pos,widths=0.6,patch_artist=True,showfliers=False,medianprops=dict(color='#191919'))
     for p in bp['boxes']: p.set_facecolor(COL[c]); p.set_alpha(0.6)
     for i in pos: ax.text(i,-4.6,f'n={len(data[i])}',ha='center',fontsize=7,color='#666666')
+    for i,x in enumerate(data):   # classes with only 1-2 places (e.g. Rome and Milan): show each place, never drop them
+        if 0<len(x)<3:
+            ax.scatter([i]*len(x),x,color=COL[c],edgecolors='#191919',linewidths=.6,s=36,zorder=4)
+            ax.plot([i-0.25,i+0.25],[x.median()]*2,color='#191919',lw=1.2,zorder=4)
+            ax.text(i,-4.6,f'n={len(x)}',ha='center',fontsize=7,color='#666666')
     ax.axhline(0,color='#191919',lw=.8); ax.set_xticks(range(len(LB))); ax.set_xticklabels(LB,rotation=30); ax.set_title(f'{c} {a}–{b}',loc='left'); ax.set_ylim(-5,3)
 axs[0,0].set_ylabel('%/yr'); axs[1,0].set_ylabel('%/yr')
 fig.suptitle('Spread of growth rates within each size class (box = middle 50%, whiskers = 1.5×IQR)',x=.01,ha='left',fontweight='bold')

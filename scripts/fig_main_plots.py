@@ -9,7 +9,7 @@ def bucket_med(d):
         dec=('cagr',lambda x:(x<0).mean()),pw=('pop1','sum'),p0=('pop0','sum'))
     s['pw']=(s.pw/s.p0)**(1/d.years.iloc[0])-1; return s.reset_index()
 xmid={l:np.sqrt(max(a,300)*min(b,3e7)) for l,a,b in zip(LAB,EDGES[:-1],EDGES[1:])}
-def lineplot(ax,D,title,minn=3,combined=True):
+def lineplot(ax,D,title,minn=1,combined=True):
     meds=[]
     for c in CS:
         d=D[D.country==c]
@@ -49,7 +49,7 @@ fig.savefig('figs/Z_GHSL_caution_scatter_lowess_ghsl_by_country.png'); plt.close
 # FIG 4 share declining
 fig,ax=plt.subplots(figsize=(9,5))
 for c in CS:
-    s=bucket_med(G[(G.country==c)&(G.y0==2000)&(G.y1==2020)]); s=s[s.n>=3]; x=[xmid[b] for b in s.bucket]
+    s=bucket_med(G[(G.country==c)&(G.y0==2000)&(G.y1==2020)]); s=s[s.n>=1]; x=[xmid[b] for b in s.bucket]
     ax.plot(x,s.dec*100,color=COL[c],marker=MK[c],label=c)
 ax.axhline(50,color='#666666',ls='--',lw=1); ax.axvline(1e5,color='#666666',ls=':'); ax.set_xscale('log'); ax.set_ylabel('% of settlements that shrank 2000–2020'); ax.set_xlabel('Population 2000')
 ax.set_xticks([1e3,1e4,1e5,1e6,1e7]); ax.set_xticklabels(['1k','10k','100k','1M','10M']); ax.legend(); ax.set_title('Share of settlements shrinking, by size (GHSL 2000–2020)',loc='left')

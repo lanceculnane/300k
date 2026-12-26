@@ -10,7 +10,7 @@ def bs(d,rel=False):
     nat=(d.pop1.sum()/d.pop0.sum())**(1/d.years.iloc[0])-1
     s=d.groupby('b',observed=True).agg(n=('cagr','size'),med=('cagr','median'),dec=('cagr',lambda x:(x<0).mean()))
     if rel: s['med']=s.med-nat
-    return s[s.n>=3]
+    return s[s.n>=1]
 fig,axs=plt.subplots(2,3,figsize=(16,9),sharex=True)
 rows=[]
 for j,(wn,S) in enumerate(W.items()):

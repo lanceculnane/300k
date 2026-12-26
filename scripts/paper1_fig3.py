@@ -27,7 +27,7 @@ ax.bar(x,R.sh,width=0.66,color=['#d4d4d4' if v>=50 else '#6f6f6f' for v in R.sh]
 for xi,v in zip(x,R.sh): ax.text(xi,v+1.5,f'{v:.0f}%',ha='center',fontsize=8.5,bbox=dict(fc='white',ec='none',pad=0.5))
 ax.axhline(50,color='#191919',lw=.9,ls='--'); ax.set_ylim(0,100); ax.set_ylabel('% of municipalities that shrank')
 for i,ax in enumerate(axs):
-    ax.axvline(6.5,color='#666666',lw=1.2,ls=':'); ax.text(6.42,ax.get_ylim()[0]+0.015*(ax.get_ylim()[1]-ax.get_ylim()[0]),'300K',fontsize=9,color='#444444',va='bottom',ha='right')
+    ax.axvline(6.5,color='#666666',lw=1.2,ls=':'); ax.text(6.42,ax.get_ylim()[0]+0.015*(ax.get_ylim()[1]-ax.get_ylim()[0]),'300k',fontsize=9,color='#444444',va='bottom',ha='right')
     ax.set_xticks(x); ax.set_xticklabels([f'{l}\nn={int(n)}' for l,n in zip(LB,R.n)],fontsize=8)
     ax.set_xlabel('Municipality population at start of window (n = municipalities, all countries)')
 axs[0].set_title('A   Growth relative to own country\n',loc='left',fontsize=11); axs[1].set_title('B   Share of municipalities shrinking\n',loc='left',fontsize=11)

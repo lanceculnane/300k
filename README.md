@@ -1,8 +1,8 @@
-# The 300K Rule
+# The Rule of 300k
 
 Town and city size versus population growth in four countries that are already shrinking: **Japan, South Korea, Italy and Russia**.
 
-**Main finding (preliminary).** After each country's population peak, municipalities under ~100k shrink in all four countries, and the median place keeps losing ground relative to its own country up to roughly 300k. Above ~300k, places are on average at break-even or growing. The smaller the place, the faster it shrinks: a stable "Matthew effect" (Gibrat's law fails in every country and period). The break-even size is not fixed. It rises as national growth falls (Japan: ~10k in the early 1980s, ~100k in 2005–10, ~400–600k in 2010–20). The break-even size tracks national growth closely (Spearman ρ = −0.78 across 48 windows). For a given size, places farther from a 1M+ city grow more slowly in all four countries.
+**Main finding (preliminary).** After each country's population peak, municipalities under ~100k shrink in all four countries, and the median place keeps losing ground relative to its own country up to roughly 300k. Above ~300k, places are on average at break-even or growing. The smaller the place, the faster it shrinks: a stable "Matthew effect" (Gibrat's law fails in every country and period). The break-even size is not fixed. It rises as national growth falls (Japan: ~10k in the early 1980s, ~100k in 2005–10, ~400–600k in 2010–20). The break-even size tracks national growth closely (Spearman ρ = −0.79 across 50 country-windows; in Italy since 2015 and Korea since 2019 no size class grows). For a given size, places farther from a 1M+ city grow more slowly in all four countries.
 
 Status: working data and figures for paper 1 (SocArXiv preprint in preparation). This repository is the most complete version: all data, exploratory figures and code. The SocArXiv preprint carries a selection, and any journal version will be shorter still. Numbers may change as the data is cleaned further.
 
@@ -15,7 +15,7 @@ Status: working data and figures for paper 1 (SocArXiv preprint in preparation).
 | `figures/paper1/` | Six main figures for paper 1. |
 | `figures/supplementary/` | Supporting figures. |
 | `scripts/` | Python code used to parse sources and build every table and figure. `paper1_fig1.py`–`paper1_fig6.py` build the six main figures. |
-| `docs/` | `FINDINGS.md` (key numbers and caveats), `SOURCES.md` (raw data links), `300K_rule_chart_book.pdf` (all figures with notes). |
+| `docs/` | `FINDINGS.md` (key numbers and caveats), `SOURCES.md` (raw data links), `300k_rule_chart_book.pdf` (all figures with notes). |
 
 ## Reproduce the paper 1 figures
 ```bash
@@ -52,4 +52,4 @@ Data and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cod
 **Exception (share-alike):** the Russian 100k+ city table (`data/clean/russia_100k_cities_census_1897_2025.csv`) and the Russian 100k+ city rows in `MASTER_population_long.csv.gz` (unit_id starting `RU100K:`) are derived from Russian Wikipedia's list of Russian cities with over 100,000 people and are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), attribution: Wikipedia contributors (underlying figures from Rosstat). Wikidata-derived values are CC0.
 
 ## Citation
-Culnane, L. F. (2026). *The 300K Rule* (data and code, version 0.1). See `CITATION.cff`.
+Culnane, L. F. (2026). *The Rule of 300k* (data and code, version 0.1). See `CITATION.cff`.

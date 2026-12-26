@@ -20,7 +20,7 @@ for p,col in zip(sel,shades):
     r=J.loc[p]; be=r.breakeven; lab=f"{p[:4]}–{p[7:]}  ·  break-even ≈ {be/1e3:.0f}k"
     ax.plot(10**xs,r.intercept+r.slope*xs,color=col,lw=2.2,label=lab)
     ax.plot(r.breakeven,0,'o',color=col,ms=7,mec='white',mew=1,zorder=4)
-ax.axhline(0,color='#191919',lw=.9); ax.axvline(3e5,color='#666666',lw=1.2,ls=':'); ax.text(3e5*1.08,-2.85,'300K',fontsize=8.5,color='#444444')
+ax.axhline(0,color='#191919',lw=.9); ax.axvline(3e5,color='#666666',lw=1.2,ls=':'); ax.text(3e5*1.08,-2.85,'300k',fontsize=8.5,color='#444444')
 ax.set_xscale('log'); ax.set_xlim(1e3,1.2e7); ax.set_ylim(-3.0,2.9); ax.legend(loc='upper left',fontsize=8.5,frameon=False)
 ax.set_xticks([1e3,1e4,1e5,1e6,1e7]); ax.set_xticklabels(['1k','10k','100k','1M','10M'])
 ax.set_xlabel('Municipality population at start of window'); ax.set_ylabel('Fitted annual growth, %/yr')
