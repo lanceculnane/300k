@@ -16,5 +16,6 @@ link_or_unzip () {  # $1 = source dir, $2 = target dir
 }
 link_or_unzip "$ROOT/data/clean" "$W/clean"
 link_or_unzip "$ROOT/data/processed" "$W/master"
+(cd "$W" && python3 scripts/harmonize_units.py >/dev/null)   # rebuild harmonised units (clean/*_units.csv) from the cleaned inputs
 cp "$W/master/paper1_fig6_regressions.csv" "$W/reports/paper1_fig6_regressions.csv"
 echo "work/ ready. cd work && python3 scripts/<script>.py"

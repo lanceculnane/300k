@@ -1,11 +1,12 @@
+import sys
 import pandas as pd, numpy as np, sys; sys.path.insert(0,'scripts'); from style import *
 from statsmodels.nonparametric.smoothers_lowess import lowess
 JN={1980:117.060,1985:121.049,1990:123.611,1995:125.570,2000:126.926,2005:127.768,2010:128.057,2015:127.095,2020:126.146}  # official census totals, millions
-j=pd.read_csv('clean/japan_units.csv'); w=j.pivot_table(index='code',columns='year',values='pop'); yrs=sorted(w.columns)
+sys.path.insert(0,'scripts'); from units import jp_wide, jp_ok; w,FUKU=jp_wide(); yrs=sorted(w.columns)
 fig,axs=plt.subplots(1,2,figsize=(14,5.9),sharey=True); rows=[]
 P=list(zip(yrs[:-1],yrs[1:]))
 for i,(a,b) in enumerate(P):
-    g=(w[b]/w[a])**(1/(b-a))-1; ok=g.notna()&(g.abs()<0.04)&(w[a]>0)
+    g=(w[b]/w[a])**(1/(b-a))-1; ok=jp_ok(w,a,b,FUKU)
     lx=np.log10(w.loc[ok,a]); y=g[ok]*100; nat=((JN[b]/JN[a])**(1/(b-a))-1)*100
     post=a>=2010; col=plt.cm.Reds(0.28+0.72*i/7) if not post else ('#b3361a' if a==2010 else '#5e1607')
     for k,(ax,yy) in enumerate(zip(axs,[y,y-nat])):

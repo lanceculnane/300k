@@ -1,8 +1,7 @@
 import pandas as pd, numpy as np, sys; sys.path.insert(0,'scripts'); from style import *
 from statsmodels.nonparametric.smoothers_lowess import lowess
-it=pd.read_csv('clean/italy_comuni_2002_2025.csv',dtype={'code':str})
-ric=it[it.source.str.startswith('ISTAT ric')]; pos=it[it.source=='ISTAT POSAS']
-w=pd.concat([ric,pos[pos.year>=2019]]).pivot_table(index='code',columns='year',values='pop',aggfunc='sum')
+import sys; sys.path.insert(0,'scripts'); from units import it_wide
+w=it_wide()
 rows=[]
 for a in range(2002,2021):
     b=a+5; g=(w[b]/w[a])**(1/5)-1; ok=g.notna()&(w[a]>0)

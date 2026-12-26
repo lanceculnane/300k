@@ -1,11 +1,12 @@
+import sys
 import pandas as pd, numpy as np, sys; sys.path.insert(0,'scripts'); from style import *
 from statsmodels.nonparametric.smoothers_lowess import lowess
-j=pd.read_csv('clean/japan_units.csv'); w=j.pivot_table(index='code',columns='year',values='pop')
+sys.path.insert(0,'scripts'); from units import jp_wide, jp_ok; w,FUKU=jp_wide()
 yrs=sorted(w.columns); seqc=['#b6d5f8','#84b9f3','#519ced','#2370cd','#1757ac','#0e3d7e','#191919','#191919']
 fig,axs=plt.subplots(1,2,figsize=(14,5.2))
 rows=[]
 for i,(a,b) in enumerate(zip(yrs[:-1],yrs[1:])):
-    g=(w[b]/w[a])**(1/(b-a))-1; ok=g.notna()&(g.abs()<0.04)&(w[a]>0)
+    g=(w[b]/w[a])**(1/(b-a))-1; ok=jp_ok(w,a,b,FUKU)
     lx=np.log10(w.loc[ok,a]); y=g[ok]*100
     l=lowess(y,lx,frac=.3); axs[0].plot(10**l[:,0],l[:,1],color=plt.cm.Reds(0.3+0.7*i/7),lw=2,label=f'{a}–{b}')
     idx=np.where((l[:-1,1]<0)&(l[1:,1]>=0))[0]; z=10**l[idx[-1],0] if len(idx) else np.nan

@@ -13,26 +13,24 @@ def be(g,lx,frac):
 rows=[]
 # Japan census 5-yr
 JN={1980:117.060,1985:121.049,1990:123.611,1995:125.570,2000:126.926,2005:127.768,2010:128.057,2015:127.095,2020:126.146}
-j=pd.read_csv('clean/japan_units.csv'); w=j.pivot_table(index='code',columns='year',values='pop'); yrs=sorted(w.columns)
+import sys; sys.path.insert(0,'scripts'); from units import *
+w,FUKU=jp_wide(); yrs=sorted(w.columns)
 for a,b in zip(yrs[:-1],yrs[1:]):
-    g=(w[b]/w[a])**(1/(b-a))-1; ok=g.notna()&(g.abs()<0.04)&(w[a]>0)
+    g=(w[b]/w[a])**(1/(b-a))-1; ok=jp_ok(w,a,b,FUKU)
     f,l,st,n=be(g[ok]*100,np.log10(w.loc[ok,a]),.3)
     rows.append(dict(country='Japan',period=f'{a}–{b}',mid=(a+b)/2,first=f,last=l,state=st,ncross=n,n=int(ok.sum()),
         national=((JN[b]/JN[a])**(1/(b-a))-1)*100,national_sample=((w.loc[ok,b].sum()/w.loc[ok,a].sum())**(1/(b-a))-1)*100))
 # Korea rolling 5-yr
-k=pd.read_csv('clean/korea_mois_sigungu_2008_2025.csv',dtype={'code':str}); w=k.pivot_table(index='code',columns='year',values='pop'); KT=w.sum()
+w=kr_wide(); KT=w.sum()
 for a in range(2008,2021):
-    b=a+5; ok=w[a].notna()&w[b].notna()
-    for t in range(a,b): ok&=~(((w[t+1]/w[t]-1).abs()>0.15)&(w.index!='3600000000')).fillna(False)
+    b=a+5; ok=kr_ok(w,a,b)
     g=((w.loc[ok,b]/w.loc[ok,a])**(1/5)-1)*100
     f,l,st,n=be(g,np.log10(w.loc[ok,a]),.3)
     rows.append(dict(country='Korea',period=f'{a}–{b}',mid=a+2.5,first=f,last=l,state=st,ncross=n,n=int(ok.sum()),
         national=((KT[b]/KT[a])**(1/5)-1)*100,national_sample=((w.loc[ok,b].sum()/w.loc[ok,a].sum())**(1/5)-1)*100))
 # Italy rolling 5-yr, 1982-91 and 2002-25
 D=pd.read_csv('clean/italy_comuni_1982_1991.csv',dtype={'code':str}); w=D.pivot(index='code',columns='year',values='pop')
-it=pd.read_csv('clean/italy_comuni_2002_2025.csv',dtype={'code':str})
-ric=it[it.source.str.startswith('ISTAT ric')]; pos=it[it.source=='ISTAT POSAS']
-w2=pd.concat([ric,pos[pos.year>=2019]]).pivot_table(index='code',columns='year',values='pop',aggfunc='sum')
+w2=it_wide()
 for W,rng in [(w,range(1982,1987)),(w2,range(2002,2021))]:
     T=W.sum()
     for a in rng:

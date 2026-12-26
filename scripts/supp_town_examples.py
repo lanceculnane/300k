@@ -17,24 +17,15 @@ def _ru(n):
     n=re.sub(r'\s*\(.*\)','',str(n)); out=''.join((_RU.get(ch.lower(),ch).capitalize() if ch.isupper() else _RU.get(ch,ch)) for ch in n); return out
 ROM={'Japan':_jp,'Korea':_kr,'Italy':lambda n:n,'Russia':_ru}
 # ---- build wide tables (unit x year) with names ----
-j=pd.read_csv('clean/japan_census_1980_2020_boundaries_of_time.csv'); j=j[~j.is_pref]; j=j[~j.name.str.endswith('区')]
-wj=j.pivot_table(index='code',columns='year',values='pop'); nj=j.groupby('code').name.last()
-okj=pd.Series(True,index=wj.index)
-for a,b in zip(range(2000,2020,5),range(2005,2021,5)): okj&=~(((wj[b]/wj[a])**(1/5)-1).abs()>0.04).fillna(True)
-J=wj.loc[okj,[2000,2005,2010,2015,2020]].dropna()
-k=pd.read_csv('clean/korea_mois_sigungu_2008_2025.csv',dtype={'code':str}); wk=k.pivot_table(index='code',columns='year',values='pop'); nk=k.groupby('code').name.last()
-okk=pd.Series(True,index=wk.index)
-for a in range(2008,2025): okk&=~(((wk[a+1]/wk[a]-1).abs()>0.15)&~wk.index.isin(['3600000000'])).fillna(True)
-K=wk.loc[okk,list(range(2008,2026))].dropna()
-it=pd.read_csv('clean/italy_comuni_2002_2025.csv',dtype={'code':str}); ric=it[it.source.str.startswith('ISTAT ric')]; pos=it[it.source=='ISTAT POSAS']
-I=pd.concat([ric,pos[pos.year>=2019]]).pivot_table(index='code',columns='year',values='pop',aggfunc='sum')[list(range(2005,2026))].dropna(); ni=it.groupby('code').name.last()
-r=pd.read_csv('clean/russia_wikidata_pop_union.csv'); r=r[r.t.astype(str).str.match(r'^\d{4}')]; r['year']=r.t.str[:4].astype(int)
-big=pd.read_csv('clean/russia_100k_cities_census_1897_2025.csv')
-runame=r.groupby('item').ru.first().fillna('').str.replace(r'^(городское поселение|город|городской округ)\s+','',regex=True)
-matched=set(runame[runame.isin(set(big.name_ru))].index); r=r[~r.item.isin(matched)]
-rw=r.groupby(['item','year']).pop.max().unstack(); b=big.set_index('name_ru'); b.columns=b.columns.astype(int); b.index='RU100K:'+b.index
-R=pd.concat([rw,b])[[2002,2010,2021]].dropna(); R=R[R[2002]>0]
-nr=pd.concat([runame,pd.Series(b.index.str.replace('RU100K:',''),index=b.index)])
+import sys; sys.path.insert(0,'scripts'); from units import *
+wj,FUKU=jp_wide(); nj=pd.read_csv('clean/japan_units.csv').groupby('code').name.last()
+J=wj.loc[jp_ok(wj,2000,2020,FUKU),[2000,2005,2010,2015,2020]].dropna()
+wk=kr_wide(); nk=pd.read_csv('clean/korea_units.csv',dtype={'code':str}).groupby('code').name.last()
+K=wk.loc[kr_ok(wk,2008,2025),list(range(2008,2026))].dropna()
+I=it_wide()[list(range(2005,2026))].dropna(); ni=pd.read_csv('clean/italy_units.csv',dtype={'code':str}).groupby('code').name.last()
+R=ru_wide()[[2002,2010,2021]].dropna(); R=R[R[2002]>0]
+rw=pd.read_csv('clean/russia_wikidata_pop_union.csv'); runame=rw.groupby('item').ru.first().fillna('').str.replace(r'^(городское поселение|город|городской округ)\s+','',regex=True)
+nr=pd.concat([runame,pd.Series([i.replace('RU100K:','') for i in R.index if str(i).startswith('RU100K:')],index=[i for i in R.index if str(i).startswith('RU100K:')])])
 D={'Japan':(J,nj,'census'),'Korea':(K,nk,'resident registration'),'Italy':(I,ni,'ISTAT, 2021 boundaries'),'Russia':(R,nr,'census')}
 ED=[0,5e3,3e4,1e5,3e5,1e12]; LB=['under 5k','5k–30k','30k–100k','100k–300k','300k and over']
 SZ=['#d9cdee','#b29ddb','#8a6cc4','#5a3a9a','#2a1257']   # small = light ... large = dark

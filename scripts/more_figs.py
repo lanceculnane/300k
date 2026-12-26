@@ -18,14 +18,12 @@ ax.set_title('Implied half-life by municipality size (latest decade; blank = med
 fig.savefig('figs/14_half_life_by_size.png'); plt.close(); pd.DataFrame(rows).to_csv('master/half_life_by_bucket.csv',index=False)
 print(pd.DataFrame(rows).pivot(index='bucket',columns='country',values='half_life_years').reindex(LB).round(0).to_string())
 # 15 Russia moving threshold across Soviet/post-Soviet censuses
-r=pd.read_csv('clean/russia_wikidata_pop_union.csv'); r=r[r.t.astype(str).str.match(r'^\d{4}')]; r['year']=r.t.str[:4].astype(int)
-big=pd.read_csv('clean/russia_100k_cities_census_1897_2025.csv'); runame=r.groupby('item').ru.first().fillna('').str.replace(r'^(городское поселение|город|городской округ)\s+','',regex=True)
-r=r[~r.item.isin(set(runame[runame.isin(set(big.name_ru))].index))].groupby(['item','year']).pop.max().unstack()
-b=big.set_index('name_ru'); b.columns=b.columns.astype(int); R=pd.concat([r,b])
+import sys; sys.path.insert(0,'scripts'); from units import ru_wide
+R=ru_wide()   # deduplicated, Crimea excluded (harmonize_units.py)
 fig,axs=plt.subplots(1,2,figsize=(14,5.2)); out=[]
 pairs=[(1959,1970),(1970,1979),(1979,1989),(1989,2002),(2002,2010),(2010,2021)]
 for i,(a,bb) in enumerate(pairs):
-    ok=R[a].notna()&R[bb].notna()&(R[a]>0); g=((R.loc[ok,bb]/R.loc[ok,a])**(1/(bb-a))-1)*100; g=g[g.abs()<8]
+    ok=R[a].notna()&R[bb].notna()&(R[a]>0); g=((R.loc[ok,bb]/R.loc[ok,a])**(1/(bb-a))-1)*100; g=g[g.abs()<25]   # guard against Wikidata data-entry errors only; real fast-growing or emptying towns are kept
     lx=np.log10(R.loc[g.index,a]); l=lowess(g,lx,frac=.35)
     axs[0].plot(10**l[:,0],l[:,1],color=plt.cm.Blues(0.35+0.65*i/5),lw=2,label=f'{a}–{bb} (n={len(g)})')
     idx=np.where((l[:-1,1]<0)&(l[1:,1]>=0))[0]; out.append(dict(period=f'{a}–{bb}',mid=(a+bb)/2,zero=10**l[idx[-1],0] if len(idx) else (np.nan if (l[:,1]<0).all() else 0),all_neg=(l[:,1]<0).all(),all_pos=(l[:,1]>0).all()))

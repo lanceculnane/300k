@@ -1,10 +1,9 @@
 import pandas as pd, numpy as np, sys; sys.path.insert(0,'scripts'); from style import *
 from statsmodels.nonparametric.smoothers_lowess import lowess
-k=pd.read_csv('clean/korea_mois_sigungu_2008_2025.csv',dtype={'code':str}); w=k.pivot_table(index='code',columns='year',values='pop')
+import sys; sys.path.insert(0,'scripts'); from units import kr_wide, kr_ok; w=kr_wide()
 rows=[]; fig,axs=plt.subplots(1,2,figsize=(14,5))
 for i,a in enumerate(range(2008,2021)):
-    b=a+5; ok=w[a].notna()&w[b].notna()
-    for t in range(a,b): ok&=~(((w[t+1]/w[t]-1).abs()>0.15)&(w.index!='3600000000')).fillna(False)
+    b=a+5; ok=kr_ok(w,a,b)
     g=((w.loc[ok,b]/w.loc[ok,a])**(1/5)-1)*100; lx=np.log10(w.loc[ok,a]); l=lowess(g,lx,frac=.3)
     if a in (2008,2012,2016,2020): axs[0].plot(10**l[:,0],l[:,1],color=plt.cm.YlOrBr(0.35+0.6*(a-2008)/12),lw=2,label=f'{a}–{b}')
     idx=np.where((l[:-1,1]<0)&(l[1:,1]>=0))[0]; nat=(w.loc[ok,b].sum()/w.loc[ok,a].sum())**(1/5)-1

@@ -1,10 +1,10 @@
 # The Rule of 300k
 
-**Read the paper:** [Paper 1, GitHub draft v0.1, on the web](paper/Rule_of_300k_paper1.md) · [PDF](paper/Rule_of_300k_paper1_GitHub_draft_v0.1.pdf) · all versions in [`paper/`](paper/)
+**Read the paper:** [Paper 1, GitHub draft v0.2, on the web](paper/Rule_of_300k_paper1.md) · [PDF](paper/Rule_of_300k_paper1_GitHub_draft_v0.2.pdf) · [short SocArXiv version](paper/Rule_of_300k_paper1_SocArXiv_v1.md) · all versions in [`paper/`](paper/)
 
 Town and city size versus population growth in four countries that are already shrinking: **Japan, South Korea, Italy and Russia**.
 
-**Main finding (preliminary).** In countries whose populations are already falling, towns and cities under ~300,000 people mostly shrink, and the smaller they are, the faster they shrink. In the decade after each country's peak, 77–83% of municipalities under 100k shrank. Measured against each country's own national rate, median growth climbs like a staircase with size and first turns positive at 300–500k: the **Rule of 300k**. The break-even size is not fixed: it rises as national growth falls (Japan: ~10k in the early 1980s, ~95k in 2005–10, ~400–600k after its 2010 peak; Spearman ρ = −0.79 across 50 country-windows; in Italy since 2015 and Korea since 2019 no size class grows). Underneath is a persistent Matthew effect: growth rises with size in all 29 country-windows tested, so Gibrat's law fails everywhere. For a given size, places farther from a 1M+ city grow more slowly in all four countries. Italy is the mildest case, mainly because of its dense mesh of small towns and Italians' low mobility, not because of immigration.
+**Main finding (preliminary).** In countries whose populations are already falling, towns and cities under ~300,000 people mostly shrink, and the smaller they are, the faster they shrink. In the decade after each country's peak, 76–84% of municipalities in each size class under 100k shrank. Measured against each country's own national rate, median growth climbs like a staircase with size and first turns positive at 300–500k: the **Rule of 300k**. The break-even size is not fixed: it rises as national growth falls (Japan: ~10k in the early 1980s, ~96k in 2005–10, ~400–600k after its 2010 peak; Spearman ρ = −0.79 across 50 country-windows; in recent five-year windows in Italy (from 2015–20) and Korea (from 2018–23) no size class grows). Underneath is a persistent Matthew effect: growth rises with size in all 29 country-windows tested, so Gibrat's law fails everywhere. For a given size, places farther from a 1M+ city grow more slowly in all four countries. Italy is the mildest case, mainly because of its dense mesh of small towns and Italians' low mobility, not because of immigration.
 
 ![Figure 3: post-peak growth by size, four countries combined](figures/paper1/fig3_combined_staircase_postpeak.png)
 *Figure 3 of the paper: median growth relative to each country's national rate (left) and share of places shrinking (right), by size, in the decade after each country's population peak.*
@@ -23,14 +23,15 @@ Town and city size versus population growth in four countries that are already s
 
 | If you want to... | Go to |
 |---|---|
-| Read the paper | [Web version](paper/Rule_of_300k_paper1.md) · [PDF](paper/Rule_of_300k_paper1_GitHub_draft_v0.1.pdf) |
+| Read the paper | [Web version](paper/Rule_of_300k_paper1.md) · [PDF](paper/Rule_of_300k_paper1_GitHub_draft_v0.2.pdf) |
+| Read the short version | [SocArXiv preprint v1 (web)](paper/Rule_of_300k_paper1_SocArXiv_v1.md) · [PDF](paper/Rule_of_300k_paper1_SocArXiv_v1.pdf) |
 | See every chart with short notes | [`docs/300k_rule_chart_book.pdf`](docs/300k_rule_chart_book.pdf) |
 | Get the key numbers and caveats fast | [`docs/FINDINGS.md`](docs/FINDINGS.md) |
 | Use the data | [`data/processed/`](data/processed/) (start with `growth_windows_municipal.csv`) |
 | Rebuild the figures | [Reproduce the paper 1 figures](#reproduce-the-paper-1-figures) below |
 | Check a data source | [`docs/SOURCES.md`](docs/SOURCES.md) |
 
-Status: paper 1 is posted here as a GitHub working-paper draft (v0.1, December 2026); a shorter SocArXiv preprint is in preparation. This repository is the most complete version: all data, exploratory figures and code. The SocArXiv preprint carries a selection, and any journal version will be shorter still. Numbers may change as the data is cleaned further.
+Status: paper 1 is posted here as a GitHub working-paper draft (v0.2, December 2026), with a shorter SocArXiv version ready to post. This repository is the most complete version: all data, exploratory figures and code. The SocArXiv preprint carries a selection, and any journal version will be shorter still. Numbers may change as the data is cleaned further.
 
 ## Contents
 | Folder | What's in it |
@@ -79,4 +80,4 @@ Data and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cod
 **Exception (share-alike):** the Russian 100k+ city table (`data/clean/russia_100k_cities_census_1897_2025.csv`) and the Russian 100k+ city rows in `MASTER_population_long.csv.gz` (unit_id starting `RU100K:`) are derived from Russian Wikipedia's list of Russian cities with over 100,000 people and are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), attribution: Wikipedia contributors (underlying figures from Rosstat). Wikidata-derived values are CC0.
 
 ## Citation
-Culnane, L. F. (2026). *The Rule of 300k: in post-peak countries, only cities above about 300,000 people have a good chance of avoiding long-term population decline.* GitHub working paper, v0.1. https://github.com/lanceculnane/300k. Data and code: see `CITATION.cff`.
+Culnane, L. F. (2026). *The Rule of 300k: in post-peak countries, only cities above about 300,000 people have a good chance of avoiding long-term population decline.* GitHub working paper, v0.2. https://github.com/lanceculnane/300k. Data and code: see `CITATION.cff`.

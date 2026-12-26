@@ -1,6 +1,6 @@
 # The Rule of 300k: in post-peak countries, only cities above about 300,000 people have a good chance of avoiding long-term population decline
 
-*Draft v0.1, 25 December 2026 · [PDF version](Rule_of_300k_paper1_GitHub_draft_v0.1.pdf)*
+*Draft v0.2, 25 December 2026 · [PDF version](Rule_of_300k_paper1_GitHub_draft_v0.2.pdf) · Short SocArXiv version: [PDF](Rule_of_300k_paper1_SocArXiv_v1.pdf), [Markdown](Rule_of_300k_paper1_SocArXiv_v1.md)*
 
 **L. F. Culnane** · Independent researcher · Data, code and figures: [github.com/lanceculnane/300k](https://github.com/lanceculnane/300k)
 
@@ -10,9 +10,9 @@
 
 In the four countries whose populations are already falling, towns and cities under \~300,000 people mostly shrink, and the smaller they are, the faster they shrink. I assembled municipal population data for Japan (census, 1980–2020), South Korea (resident registration, 2008–2025), Italy (ISTAT, 1982–2025 on fixed boundaries) and Russia (census, 1959–2021, plus 2025 estimates for large cities): about 11,000 municipalities.
 
-In the decade after each country’s population peak, 77–83% of municipalities under 100,000 shrank. Growth rises with size like a staircase. Measured against its own country’s national rate, the typical place under 1,000 people grew 1.45 percentage points a year more slowly, the typical place of 200–300k 0.20 points more slowly, and the typical place of 300–500k 0.20 points faster; 300–500k is also the first size class in which fewer than half of places shrank. I call this the Rule of 300k: in a country whose population is falling, places above roughly 300,000 have a realistic chance of holding steady or growing, while most places below it are likely to keep losing people in the short term, if not indefinitely.
+In the decade after each country’s population peak, 76–84% of municipalities in each size class under 100,000 shrank (average of the four countries). Growth rises with size like a staircase. Measured against its own country’s national rate, the typical place under 1,000 people grew 1.63 percentage points a year more slowly, the typical place of 200–300k 0.19 points more slowly, and the typical place of 300–500k 0.21 points faster; 300–500k is also the first size class in which fewer than half of places shrank. I call this the Rule of 300k: in a country whose population is falling, places above roughly 300,000 have a realistic chance of holding steady or growing, while most places below it are likely to keep losing people in the short term, if not indefinitely.
 
-The number is not a constant. This break-even number rises as national growth falls (Spearman ρ = −0.79 across 50 country-windows). Japan’s moved from about 10,000 people in the early 1980s to about 95,000 in 2005–10 and to roughly 400,000–600,000 after its 2010 peak; in Italy since 2015 and in Korea since 2019, no size class grows at all. A “Rule of 100k” fits countries with below-replacement fertility whose populations are still growing; a “Rule of 300k” fits countries already in decline.
+The number is not a constant. This break-even number rises as national growth falls (Spearman ρ = −0.79 across 50 country-windows). Japan’s moved from about 10,000 people in the early 1980s to about 95,000 in 2005–10 and to roughly 400,000–600,000 after its 2010 peak; in recent five-year windows in Italy (from 2015–20) and Korea (from 2018–23), no size class grows at all. A “Rule of 100k” fits countries with below-replacement fertility whose populations are still growing; a “Rule of 300k” fits countries already in decline.
 
 Underneath the rule is a persistent Matthew effect, a pattern well known in biology and network science but perhaps underdiscussed in demography. Robust regressions of growth on log size are positive in all 29 country-windows tested (90% intervals exclude zero), which rejects both Gibrat’s law of size-independent growth and the convergence predicted by counterurbanization. In Japan, a place ten times larger has grown about 1%/yr faster for 40 years, even as national growth sank. Distance matters too: controlling for size, places farther from a city of 1 million or more grow more slowly in all four countries.
 
@@ -24,7 +24,7 @@ The rule is offered as a simple, honest summary for planners and the public, wit
 
 ### 1.1 An accidental finding
 
-As stated in the abstract, the thesis is this: if current trends continue, most towns and cities below 300,000 people in post-peak countries will continue losing residents, year after year, with no turning point in sight, absent radical changes in society. It did not start as a hypothesis. It came out of exploratory data analysis: looking up town after town in Japan, South Korea, Russia and Italy, one sees that smaller places have been losing a larger share of their population than larger ones. A village of 2,000 losing 30% in twenty years sits next to a city of 350,000 that grew 7% (Supplementary Figure S12).
+As stated in the abstract, the thesis is this: if current trends continue, most towns and cities below 300,000 people in post-peak countries will continue losing residents, year after year, with no turning point in sight, absent radical changes in society. It did not start as a hypothesis. It came out of exploratory data analysis: looking up town after town in Japan, South Korea, Russia and Italy, one sees that smaller places have been losing a larger share of their population than larger ones. A town of 4,000 losing 31% in twenty years sits next to a city of 350,000 that grew 7% (Supplementary Figure S12).
 
 That pattern is interesting in a purely mathematical sense. If growth depended only on chance, a place’s size would tell you nothing about its future growth rate. Economists call that benchmark Gibrat’s law (Gibrat 1931). If growth instead rewards size, small places fall further behind every year, a compounding process that physicists, sociologists and biologists know as cumulative advantage or the Matthew effect (Merton 1968; Simon 1955; Perc 2014). The question is: which description fits towns in post-peak countries, and is there a simple number that planners and the public can use to understand the break-even point?
 
@@ -68,7 +68,7 @@ A biologist’s lens may also help with a bias that demographers rarely name: an
 
 This paper does not use the word “extinct” for its findings. It describes places as continuing to decrease in population, which at constant rates amounts to the same thing over a long enough horizon. The fuller argument, including towns that have already been abandoned and the arithmetic of repeated halvings, is reserved for a companion paper.
 
-At current rates, the median Japanese municipality of 1,000–30,000 people would halve in roughly 37–51 years (Supplementary Figure S4), so disappearance would take centuries, not decades. Each city and region can decide whether it wants to change that trajectory, and broad changes such as migration, new technology or longer lives could change it for everyone. Words like “extinction” can be called inflammatory and risk becoming self-fulfilling (Kondo 2024). Kondo also shows that 879 of 1,741 Japanese municipalities had already halved their population of women aged 20–39 between 1980 and 2020 without disappearing, a useful reminder that halving is not vanishing.
+At current rates, the median Japanese municipality of 1,000–30,000 people would halve in roughly 32–51 years (Supplementary Figure S4), so disappearance would take centuries, not decades. Each city and region can decide whether it wants to change that trajectory, and broad changes such as migration, new technology or longer lives could change it for everyone. Words like “extinction” can be called inflammatory and risk becoming self-fulfilling (Kondo 2024). Kondo also shows that 879 of 1,741 Japanese municipalities had already halved their population of women aged 20–39 between 1980 and 2020 without disappearing, a useful reminder that halving is not vanishing.
 
 Yet villages in Russia have emptied, and between 2010 and 2020, 8,370 of Japan’s 180,219 inhabited 1 km census grid cells went from having residents to having none. Would the people who lived there find the word over-dramatic, or would they have wanted more warning before every elementary school, post office and town hall closed? It is a “damned if you do, damned if you don’t” situation. The best response is to present the data, and the nuances in it, as clearly as possible, so that present and future leaders can make clear-eyed decisions, ideally at the urging of an informed public.
 
@@ -90,24 +90,24 @@ The analysis uses the lowest administrative level with consistent population cou
 
 | Country | Source | Years used | Units in main post-peak window | Population covered at start | National peak |
 | --- | --- | --- | --- | --- | --- |
-| Japan | Population Census (e-Stat), boundaries of each census year; 1 km census grid 2000–2020 | 1980–2020, every 5 years | 1,682 (2010–2020) | 126.5 million | \~2010 |
-| South Korea | Ministry of the Interior and Safety (MOIS) resident registration, by si/gun/gu | 2008–2025, annual | 159 (2019–2025) | 51.7 million | 2019 (registration) |
-| Italy | ISTAT reconstructed series 1982–1991 and 2002–2018, POSAS 2019–2025, all on 2021 boundaries | 1982–1991, 2002–2025, annual | 7,882 (2014–2025) | 60.3 million | 2014 |
-| Russia | Rosstat censuses via the Russian Wikipedia list of 174 cities over 100,000; Wikidata census values for smaller towns | 1959–2021 censuses; 2025 estimates for large cities | 1,269 (2010–2021) | 90.8 million | 1993 |
+| Japan | Population Census (e-Stat), boundaries of each census year; 1 km census grid 2000–2020 | 1980–2020, every 5 years | 1,706 (2010–2020) | 127.8 million | \~2010 |
+| South Korea | Ministry of the Interior and Safety (MOIS) resident registration, by si/gun/gu | 2008–2025, annual | 160 (2019–2025) | 51.8 million | 2019 (registration) |
+| Italy | ISTAT reconstructed series 1982–1991 and 2002–2018, POSAS 2019–2025, all on 2021 boundaries | 1982–1991, 2002–2025, annual | 7,878 (2014–2025) | 60.3 million | 2014 |
+| Russia | Rosstat censuses via the Russian Wikipedia list of 174 cities over 100,000; Wikidata census values for smaller towns | 1959–2021 censuses; 2025 estimates for large cities | 1,255 (2010–2021) | 88.6 million | 1993 |
 
-**Japan.** Municipal populations come from the census time series published on e-Stat for 1980–2020, each year on that year’s boundaries. Wards of designated cities are dropped and their parent cities kept, and Tokyo’s 23 special wards are combined into a single unit (code 13100), the same treatment Korea’s statistics give Seoul. Japan’s municipalities were heavily merged in the Heisei amalgamations, which cut their number from 3,232 in 1999 to 1,727 in 2010. To keep mergers from appearing as growth, any municipality whose growth in a five-year step exceeds ±4% per year is dropped from windows containing that step. As an independent, merger-proof check, I also rebuilt settlements from the official 1 km census grid for 2000–2020: contiguous cells (8-connected) with at least 300 residents per km² are joined into settlements whose boundaries never change.
+**Japan.** Municipal populations come from the census time series published on e-Stat for 1980–2020, each year on that year’s boundaries. Wards of designated cities are dropped and their parent cities kept, and Tokyo’s 23 special wards are combined into a single unit (code 13100), the same treatment Korea’s statistics give Seoul. Japan’s municipalities were heavily merged in the Heisei amalgamations, which cut their number from 3,232 in 1999 to 1,727 in 2010. Units are harmonised in four steps (script harmonize\_units.py). First, pure code changes, where a municipality changed status (for example, a town becoming a city) without changing territory, are linked across censuses when prefecture and name stem match and population changes by only a few percent. Second, the few mergers of 2010–2020 are folded onto 2020 boundaries, so the post-peak windows use fixed territory. Third, to keep earlier mergers from appearing as growth, a municipality whose growth in any five-year step exceeds +4% per year is dropped from windows containing that step; declines are never used to exclude a place, so genuinely shrinking villages and the towns hit by the 2011 tsunami stay in. Fourth, the twelve Fukushima municipalities affected by the 2011 nuclear evacuation are excluded from windows after 2010, because their losses reflect evacuation orders rather than demographic change. As an independent, merger-proof check, I also rebuilt settlements from the official 1 km census grid for 2000–2020: contiguous cells (8-connected) with at least 300 residents per km² are joined into settlements whose boundaries never change.
 
-**South Korea.** Annual resident-registration populations for every si/gun/gu, 2008–2025, come from the MOIS statistics portal. Metropolitan cities (Seoul, Busan, Daegu, Incheon, Gwangju, Daejeon, Ulsan) are single units, matching Japan’s treatment of Tokyo and designated cities. Renamed provinces (Gangwon and Jeonbuk special self-governing provinces) are harmonised, and administrative jumps above 15% in a single year are excluded, apart from Sejong City, whose rapid growth is real. Registration counts are not censuses, but they track the national total closely (51.08 million against 51.12 million in the official series for the same date).
+**South Korea.** Annual resident-registration populations for every si/gun/gu, 2008–2025, come from the MOIS statistics portal. Metropolitan cities (Seoul, Busan, Daegu, Incheon, Gwangju, Daejeon, Ulsan) are single units, matching Japan’s treatment of Tokyo and designated cities. Renamed provinces (Gangwon and Jeonbuk special self-governing provinces) and recoded units are harmonised, and the reorganisations of the period are folded onto current boundaries (Changwon with Masan and Jinhae, 2010; Cheongwon into Cheongju, 2014; Gunwi into Daegu, 2023; the county-to-city conversions of Dangjin and Yeoju), giving the same 160 units in every year. No unit is excluded for fast growth, so real growth in places such as Sejong, Hanam and Hwaseong is kept. Registration counts are not censuses, but they track the national total closely (51.08 million against 51.12 million in the official series for the same date).
 
-**Italy.** ISTAT publishes municipal populations reconstructed on current boundaries, which makes Italy the cleanest panel in the study. I use the inter-census reconstruction for 1982–1991 and 2002–2018 and the POSAS resident population for 2019–2025, all harmonised to 2021 boundaries; 7,882 comuni have complete series for the main window.
+**Italy.** ISTAT publishes municipal populations reconstructed on current boundaries, which makes Italy the cleanest panel in the study. I use the inter-census reconstruction for 1982–1991 and 2002–2018 and the POSAS resident population for 2019–2025, all harmonised to 2021 boundaries; 7,878 comuni have complete series for the main window. Two comuni created by splitting existing ones (Baranzate, 2004; Mappano, 2017) are recombined with the comuni they came from, so that the split does not appear as a loss.
 
-**Russia.** Russia lacks an easily downloadable long municipal panel, so the analysis combines two open sources. For the 174 cities of 100,000 or more, census populations from 1959 to 2021 (and 2025 estimates) come from the Russian Wikipedia list, which compiles Rosstat figures. For smaller towns, census values are taken from Wikidata (population with a point-in-time qualifier; Vrandečić and Krötzsch 2014), matched by name and deduplicated against the large-city list. This captures most urban places but not rural districts, so the Russian sample covers about 91 million of about 143 million residents and is less complete for very small places. The 2021 census includes Crimea and Sevastopol, which were not in the 2010 census; national growth for 2010–2021 is computed on the 2010 territory (about +0.12%/yr rather than +0.27%/yr).
+**Russia.** Russia lacks an easily downloadable long municipal panel, so the analysis combines two open sources. For the 174 cities of 100,000 or more, census populations from 1959 to 2021 (and 2025 estimates) come from the Russian Wikipedia list, which compiles Rosstat figures. For smaller towns, census values are taken from Wikidata (population with a point-in-time qualifier; Vrandečić and Krötzsch 2014), matched to the large-city list by name and population (within 15% in 2010 or 2021), so that no city is counted twice. Towns in Crimea and Sevastopol are excluded throughout, so that every window covers the same territory. This captures most urban places but not rural districts, so the Russian sample covers about 89 million of about 143 million residents and is less complete for very small places. The 2021 census includes Crimea and Sevastopol, which were not in the 2010 census; national growth for 2010–2021 is computed on the 2010 territory (about +0.12%/yr rather than +0.27%/yr).
 
 **Geography.** Coordinates come from Wikidata, ISTAT and Natural Earth. Distance to the nearest city of 1 million or more is the great-circle (haversine) distance between municipal centroids. A 1M+ city’s distance to itself is zero, and these cities are analysed separately.
 
 **What was tested and rejected.** The EU’s Global Human Settlement Layer population grid (GHS-POP R2023A; Schiavina et al. 2023) was examined as a harmonised alternative. It was rejected for growth-by-size analysis because each country’s grid derives from a single recent census distributed over time using built-up area, so its growth rates are partly modelled rather than observed. Figures based on it are kept in the repository for transparency, clearly labelled.
 
-All cleaned tables, the merged master file (`MASTER_population_long.csv.gz`), raw downloads where licences allow, and the scripts that build every figure are in the repository (Section 7).
+Checks. Japan’s summed municipal populations match the official census totals in every year; no unit appears twice in any country-year; and Italy shows no break where the reconstructed series meets POSAS (median change 2018–19 −0.56%, against −0.51% to −0.60% in neighbouring years). No minimum-sample filter is applied to size classes, so classes with one or two places (for example, Italy’s two cities over 1 million, Rome and Milan) are always shown. All cleaned tables, the merged master file (`MASTER_population_long.csv.gz`), raw downloads where licences allow, and the scripts that build every figure are in the repository (Section 7).
 
 ## 3. Methods
 
@@ -117,15 +117,11 @@ The methods are deliberately simple: medians by size class, smoothed curves and 
 
 For municipality *i* between years *t0* and *t1*, growth is the compound annual growth rate:
 
-$$
-g_i = \left( \frac{P_{i,t_1}}{P_{i,t_0}} \right)^{1/(t_1 - t_0)} - 1
-$$
+gᵢ = (Pᵢ,ₜ₁ / Pᵢ,ₜ₀)^(1/(t₁ − t₀)) − 1
 
 National growth for the same window is computed the same way from the summed population of all municipalities in the sample, so it is population-weighted:
 
-$$
-g_{nat} = \left( \frac{\sum_i P_{i,t_1}}{\sum_i P_{i,t_0}} \right)^{1/(t_1 - t_0)} - 1
-$$
+g\_nat = (Σᵢ Pᵢ,ₜ₁ / Σᵢ Pᵢ,ₜ₀)^(1/(t₁ − t₀)) − 1
 
 *Relative growth* is g\_i − g\_nat, in percentage points per year. It answers the question “is this place gaining or losing ground within its own country?” and removes differences in national growth, so that countries can be compared on one scale. Absolute growth answers the more practical question “is this place getting bigger or smaller?” Both are reported.
 
@@ -139,7 +135,7 @@ Short, recent windows were chosen over long-run averages because the size–grow
 
 Municipalities are grouped by their population at the start of each window: under 1,000; 1,000–3,000; 3,000–10,000; 10,000–30,000; 30,000–100,000; 100,000–300,000 (split into 100–200k and 200–300k where sample sizes allow); 300,000–1 million (split into 300–500k and 500k–1M where possible); and over 1 million. Classifying by start-of-window size avoids the bias that arises when places are classified by their end size.
 
-For each country and class I report the median growth (robust to outliers such as resort towns and disaster areas) and the share of places that shrank. The four-country figures give each country equal weight: they are the unweighted mean of the four country medians or shares. Without this, Italy’s roughly 7,900 comuni would dominate the 159 Korean units. Classes with only one or two municipalities in a country are labelled on the figures.
+For each country and class I report the median growth (robust to outliers such as resort towns and disaster areas) and the share of places that shrank. The four-country figures give each country equal weight: they are the unweighted mean of the four country medians or shares. Without this, Italy’s roughly 7,900 comuni would dominate the 160 Korean units. Classes with only one or two municipalities in a country are labelled on the figures.
 
 ### 3.4 Smoothed curves and the break-even size
 
@@ -151,9 +147,7 @@ The *moving threshold* repeats this for every available window: each five-year c
 
 Gibrat’s law is tested with a robust (Huber M-estimator; Huber 1964) regression of annual growth, in percent, on log₁₀ starting population, for municipalities of 1,000 people or more:
 
-$$
-g_i \times 100 = a + b \, \log_{10} P_{i,t_0} + \varepsilon_i
-$$
+100·gᵢ = a + b·log₁₀ Pᵢ,ₜ₀ + εᵢ
 
 The slope *b* is the extra growth, in percentage points per year, of a place ten times larger. Gibrat’s law predicts b = 0, convergence or counterurbanization predicts b < 0, and a Matthew effect predicts b > 0. Intervals are 90% (±1.645 standard errors). The fitted line also gives an independent, parametric estimate of the break-even size: the population at which fitted growth equals zero, 10^(−a/b).
 
@@ -183,7 +177,7 @@ Figure 1B removes national growth from each curve. If only the national tide had
 
 ### 4.2 Growth by size in four countries
 
-In the post-peak regime, small places shrink fastest in every country, and the gap narrows steadily with size (Figure 2). In absolute terms (panels A and B), the median municipality under 100,000 is shrinking in all four countries and both window lengths. In the ten-year windows, the median Japanese municipality of 1,000–3,000 people shrank by 1.86%/yr and the median Japanese municipality of 3,000–10,000 by 1.73%/yr; Korean counties of 3,000–30,000 shrank by 1.2–1.7%/yr; Russian towns under 1,000 shrank by 2.08%/yr. Even the 100,000–300,000 class shrank in all four countries (−0.08 to −0.77%/yr). Above 300,000 the picture is mixed: Korea’s 300,000–1 million class grew by +0.33%/yr (largely the satellite cities around Seoul), Russia’s by +0.16%/yr, Japan’s was flat (−0.01%/yr) and Italy’s shrank (−0.36%/yr).
+In the post-peak regime, small places shrink fastest in every country, and the gap narrows steadily with size (Figure 2). In absolute terms (panels A and B), the median municipality under 100,000 is shrinking in all four countries and both window lengths. In the ten-year windows, the median Japanese municipality of 1,000–3,000 people shrank by 2.13%/yr and the median Japanese municipality of 3,000–10,000 by 1.74%/yr; Korean counties of 3,000–30,000 shrank by 1.2–1.7%/yr; Russian towns under 1,000 shrank by 2.07%/yr. Even the 100,000–300,000 class shrank in all four countries (−0.08 to −0.77%/yr). Above 300,000 the picture is mixed: Korea’s 300,000–1 million class grew by +0.33%/yr (largely the satellite cities around Seoul), Russia’s by +0.18%/yr, Japan’s was flat (0.00%/yr) and Italy’s shrank (−0.36%/yr).
 
 Relative to each country’s own growth rate (panels C and D), the pattern becomes a clean staircase. The dashed four-country average climbs from about −1.4%/yr at the bottom of the size range to zero just above 300,000. Japan, Korea and Russia follow it closely. Italy is flatter: its comuni from 3,000 to 300,000 track the national rate within about 0.1 percentage points, and only places under about 3,000 fall clearly behind. In absolute terms almost every Italian size class is shrinking. Italy’s case is discussed in Section 5.3, and distance to Rome or Milan turns out to explain much of it (Section 4.6).
 
@@ -195,11 +189,11 @@ The five-year windows (panels A and C) and ten-year windows (B and D) tell the s
 
 ### 4.3 Four countries combined: the Rule of 300k
 
-Pooling the four countries, with each counted equally, produces the paper’s headline result (Figure 3). Median growth relative to the national rate rises steadily with size: −1.45%/yr under 1,000 people, −1.11 at 1,000–3,000, −0.98 at 3,000–10,000, −0.84 at 10,000–30,000, −0.66 at 30,000–100,000, −0.29 at 100,000–200,000 and −0.20 at 200,000–300,000. The first class with a positive average is 300,000–500,000 (+0.20%/yr). The share of municipalities that shrank tells the same story: 81–83% for every class under 30,000, 77% at 30,000–100,000, 66% at 100,000–300,000, and 48% at 300,000–500,000, the first class in which fewer than half of places shrank.
+Pooling the four countries, with each counted equally, produces the paper’s headline result (Figure 3). Median growth relative to the national rate rises steadily with size: −1.63%/yr under 1,000 people, −1.21 at 1,000–3,000, −0.99 at 3,000–10,000, −0.84 at 10,000–30,000, −0.65 at 30,000–100,000, −0.29 at 100,000–200,000 and −0.19 at 200,000–300,000. The first class with a positive average is 300,000–500,000 (+0.21%/yr). The share of municipalities that shrank tells the same story: 81–84% for every class under 30,000, 76% at 30,000–100,000, 66% at 100,000–300,000, and 48% at 300,000–500,000, the first class in which fewer than half of places shrank.
 
-Above 300,000 the pattern is noisier, and it should be reported plainly. The 500,000–1 million class dips back to −0.09%/yr with 64% shrinking (57 places, mostly Italian and Russian regional capitals that have been losing people to their country’s largest city), while places over 1 million average +0.14%/yr with 41% shrinking. This dip does not contradict the rule as stated: the rule says that places above 300,000 have a realistic chance of holding steady or growing, not that all of them do.
+Above 300,000 the pattern is noisier, and it should be reported plainly. The 500,000–1 million class dips back to −0.08%/yr with 63% shrinking (58 places, mostly Italian and Russian regional capitals that have been losing people to their country’s largest city), while places over 1 million average +0.10%/yr with 41% shrinking. This dip does not contradict the rule as stated: the rule says that places above 300,000 have a realistic chance of holding steady or growing, not that all of them do.
 
-Bootstrap estimates of the absolute break-even from the smoothed curves agree: about 450,000 for Japan in 2010–20 (90% interval 334,000–670,000; relative to national growth, about 240,000) and about 220,000 for Russia in 2010–21 (149,000–317,000). In Italy after 2014 no size class grows in absolute terms. In Korea the 300,000–1 million class grows while the largest metropolitan cities shrink, so the smoothed curve has no single clean crossing. Taken together, the break-even in the current regime sits between roughly 200,000 and 600,000 in the three countries where it is defined. 300,000 is a fair round number for that band.
+Bootstrap estimates of the absolute break-even from the smoothed curves agree: about 480,000 for Japan in 2010–20 (90% interval 379,000–606,000; relative to national growth, about 240,000) and about 235,000 for Russia in 2010–21 (139,000–362,000). In Italy after 2014 no size class grows in absolute terms. In Korea the 300,000–1 million class grows while the largest metropolitan cities shrink, so the smoothed curve has no single clean crossing. Taken together, the break-even in the current regime sits between roughly 200,000 and 600,000 in the three countries where it is defined. 300,000 is a fair round number for that band.
 
 ![Figure 3: four countries combined, the Rule of 300k](../figures/paper1/fig3_combined_staircase_postpeak.png)
 
@@ -207,9 +201,9 @@ Bootstrap estimates of the absolute break-even from the smoothed curves agree: a
 
 ### 4.4 The break-even size moves with national growth
 
-The threshold is not fixed. It rises as national growth falls, in every country with a long enough record (Figure 4A). Japan’s break-even rose from about 10,000 people in 1980–85 to about 21,000 in 1985–90, 43,000 in 2000–05, 95,000 in 2005–10, 390,000 in 2010–15 and 580,000 in 2015–20. Korea’s held at 110,000–125,000 from 2008–13 to 2012–17, almost exactly a “Rule of 100k”, then rose to about 420,000 by 2018–23; in 2019–24 and 2020–25 no size class grew at all. Italy’s was about 2,000 in the late 1980s, fell to about 300 during the 2003–08 immigration boom, then climbed steeply after 2010 until, from 2015, no size class grew. Russia’s record is the longest: every size class grew in 1959–70; the break-even was about 330 people in 1970–79 and 1,600 in 1979–89; every size class shrank in 1989–2002, the post-Soviet collapse; and the break-even was about 250,000 in both 2002–10 and 2010–21.
+The threshold is not fixed. It rises as national growth falls, in every country with a long enough record (Figure 4A). Japan’s break-even rose from about 10,000 people in 1980–85 to about 21,000 in 1985–90, 43,000 in 2000–05, 96,000 in 2005–10, 390,000 in 2010–15 and 580,000 in 2015–20. Korea’s held at 107,000–127,000 from 2008–13 to 2012–17, almost exactly a “Rule of 100k”, then rose to about 260,000 by 2017–22; from 2018–23 on, no size class grew at all. Italy’s was about 2,000 in the late 1980s, fell to about 300 during the 2003–08 immigration boom, then climbed steeply after 2010, to about 660,000 in 2014–19; from 2015–20 on, no size class grew. Russia’s record is the longest: every size class grew in 1959–70; the break-even was about 500 people in 1970–79 and 1,500 in 1979–89; every size class shrank in 1989–2002, the post-Soviet collapse; and the break-even was about 250,000 in both 2002–10 and 2010–21.
 
-Figure 4B plots each window’s break-even against national growth in the same window, using official national totals. Across all 50 country-windows with a defined value (only Italy 2002–07, whose curve never crosses zero from below, is undefined), the rank correlation is ρ = −0.79. When national growth is above about +0.4%/yr, the break-even is in the hundreds or low thousands in Italy and Russia and around 10,000–20,000 in Japan. Near zero growth it is around 100,000. When national population falls by 0.1–0.2%/yr, it is 300,000 to 1 million, and below that, in Italy after 2015 and Korea after 2019, no size class grows at all. Korea sits above the other countries at the same national growth rate: even at +0.6%/yr its break-even was about 110,000. This probably reflects its unusually strong concentration in the capital region; the Seoul metropolitan area passed half of Korea’s population in 2020 (Korea Times 2022). The stage-dependence holds within each country, but each country has its own baseline.
+Figure 4B plots each window’s break-even against national growth in the same window, using official national totals. Across all 50 country-windows with a defined value (only Italy 2002–07, whose curve never crosses zero from below, is undefined), the rank correlation is ρ = −0.79. When national growth is above about +0.4%/yr, the break-even is in the hundreds or low thousands in Italy and Russia and around 10,000–20,000 in Japan. Near zero growth it is around 100,000. When national population falls by 0.1–0.2%/yr, it is roughly 250,000 to 650,000, and below that, in Italy from 2015–20 and Korea from 2018–23, no size class grows at all. Korea sits above the other countries at the same national growth rate: even at +0.6%/yr its break-even was about 110,000. This probably reflects its unusually strong concentration in the capital region; the Seoul metropolitan area passed half of Korea’s population in 2020 (Korea Times 2022). The stage-dependence holds within each country, but each country has its own baseline.
 
 This is the sense in which the Rule of 300k is a rule of a *stage*. Countries with below-replacement fertility whose populations are still growing sit near a Rule of 100k. Countries already in decline sit near a Rule of 300k. If national decline deepens, the same process predicts a still higher number.
 
@@ -221,9 +215,9 @@ This is the sense in which the Rule of 300k is a rule of a *stage*. Countries wi
 
 Growth rises with size in every country and every period tested (Figure 5A). All 29 robust slopes of annual growth on log₁₀ size are positive, and none of their 90% intervals reaches zero. Gibrat’s law (slope zero) and convergence (negative slope) are both rejected in all four countries.
 
-The size advantage differs by country. In Japan, a municipality ten times larger grew about 1 percentage point per year faster, and this slope stayed between 0.85 and 1.08 for forty years, from 1980–85 to 2015–20. Korea’s slope ranges from 0.58 to 1.11, with wide intervals because it has only about 159 units. Italy’s rose from 0.28 in 2002–07 to a peak of 0.63 in 2016–21, then fell to 0.39 in 2020–25. Russia’s is smallest, 0.17–0.31, even though its large cities clearly gain; Section 4.6 suggests why.
+The size advantage differs by country. In Japan, a municipality ten times larger grew about 1 percentage point per year faster, and this slope stayed between 0.86 and 1.09 for forty years, from 1980–85 to 2015–20. Korea’s slope ranges from 0.59 to 1.11, with wide intervals because it has only 160 units. Italy’s rose from 0.28 in 2002–07 to a peak of 0.63 in 2016–21, then fell to 0.39 in 2020–25. Russia’s is smallest, 0.17–0.31, even though its large cities clearly gain; Section 4.6 suggests why.
 
-Figure 5B shows why a stable slope still produces a rising threshold. Japan’s fitted lines for four intervals have similar slopes, but each sits lower than the one before as national growth falls, so the point where each line crosses zero moves to the right: about 12,000 in 1980–85, 44,000 in 1995–2000, 115,000 in 2005–10 and 313,000 in 2015–20. This straight-line estimate is completely separate from the smoothed curves of Figure 4, yet it reaches nearly the same 300,000 for Japan. For Italy and Korea the straight-line break-evens are less reliable (about 36,000 and 1.2 million), because the line is dominated by the thousands of smallest places, or rests on few units. They are best read for direction rather than level.
+Figure 5B shows why a stable slope still produces a rising threshold. Japan’s fitted lines for four intervals have similar slopes, but each sits lower than the one before as national growth falls, so the point where each line crosses zero moves to the right: about 12,000 in 1980–85, 44,000 in 1995–2000, 116,000 in 2005–10 and 305,000 in 2015–20. This straight-line estimate is completely separate from the smoothed curves of Figure 4, yet it reaches nearly the same 300,000 for Japan. For Italy and Korea the straight-line break-evens are less reliable (about 36,000 and 1.2 million), because the line is dominated by the thousands of smallest places, or rests on few units. They are best read for direction rather than level.
 
 ![Figure 5: Matthew effect slopes and Japan's fitted lines](../figures/paper1/fig5_matthew_effect_gibrat_slopes.png)
 
@@ -231,7 +225,7 @@ Figure 5B shows why a stable slope still produces a rising threshold. Japan’s 
 
 ### 4.6 Distance to a large city
 
-Controlling for size, places farther from a city of 1 million or more grow more slowly in all four countries (Figure 6). For each tenfold increase in distance, relative growth falls by 0.38 percentage points per year in Japan (standard error 0.08), 0.98 in Korea (0.35; p ≈ 0.006), 0.68 in Italy (0.02) and 1.03 in Russia (0.21). The size coefficient stays strongly positive in every country (0.37–1.16 per tenfold increase in size).
+Controlling for size, places farther from a city of 1 million or more grow more slowly in all four countries (Figure 6). For each tenfold increase in distance, relative growth falls by 0.35 percentage points per year in Japan (standard error 0.08), 1.34 in Korea (0.50; p ≈ 0.007), 0.68 in Italy (0.02) and 1.03 in Russia (0.21). The size coefficient stays strongly positive in every country (0.37–1.02 per tenfold increase in size).
 
 The countries differ in how distance and size interact. In Italy, comuni within 30 km of Rome or Milan grow faster than the national rate at every size, even under 1,000 people, while comuni more than 100 km away hover at or below the national rate at every size. In Italy, being near a big city matters more than size. In Russia the distance effect is the steepest: towns within 30 km of Moscow and St Petersburg grow at almost every size, while places more than 100 km from any 1M+ city shrink at almost every size up to several hundred thousand. This explains why Russia’s overall size slope is small (Section 4.5): where a town is matters more than how big it is. In Japan, places near a 1M+ city reach break-even at about 30,000, while remote places need about 400,000 or more. In Korea the near group shows a sharp peak around 300,000, the fast-growing satellite cities of Gyeonggi Province such as Hwaseong and Gimpo; the far group is small (20 places) and should be read loosely.
 
@@ -247,12 +241,12 @@ Several checks support the main result.
 
 - **Merger-proof grid (Japan).** Settlements rebuilt from the 1 km census grid, whose boundaries never change, show the same size gradient as the municipal data (Supplementary Figure S2). For 2000–2020 the municipal curve sits slightly above the grid curve between about 30,000 and 300,000, consistent with mergers flattering the absorbing towns. The municipal results are therefore, if anything, conservative.
 - **Spread within classes.** Medians hide variation. Every size class contains both growers and shrinkers, and small places vary more, partly because small denominators magnify change (Supplementary Figure S5). The rule describes typical places, not every place.
-- **Half-lives.** At current median rates, Japanese municipalities of 1,000–30,000 people would halve in about 37–51 years, Korean counties of 10,000–100,000 in about 57–59 years and Russian towns under 1,000 in about 33 years (Supplementary Figure S4).
+- **Half-lives.** At current median rates, Japanese municipalities of 1,000–30,000 people would halve in about 32–51 years, Korean counties of 10,000–100,000 in about 57–60 years and Russian towns under 1,000 in about 33 years (Supplementary Figure S4).
 - **Emptied grid cells.** Of Japan’s 180,219 inhabited 1 km grid cells in 2010, 8,370 (4.6%) had no residents by 2020. Cells with 1–5 residents emptied 33–39% of the time, while cells with more than 250 residents almost never did. The Fukushima evacuation zone accounts for only 394 of them.
 - **Other drivers (Italy).** In Italy, size alone explains about 15% of the variation in 2005–2025 growth across comuni. Adding remoteness, the share aged 65 and over, and macro-region raises this to about 53%, and age structure is the strongest single predictor (Supplementary Figure S10). Size is a strong summary, not the whole story; the companion paper on causes will take this further.
 - **Pre-peak and longer windows.** Windows of about 20 years that reach back into growth years show the same gradient but cross zero at smaller sizes, as expected from Section 4.4 (Supplementary Figures S3 and S6).
 
-For readers who prefer raw numbers to growth rates, Supplementary Figures S12–S14 show the typical place in each size class over the last \~17–20 years. Averaged over the four countries, the median place under 5,000 people lost about 16%, the median place of 5,000–30,000 about 9%, 30,000–100,000 about 6% and 100,000–300,000 about 1%, while places of 300,000 and over grew by about 2%. In Japan the spread runs from −30% for the smallest class to +7% for the largest (2000–2020). Figure S12 shows one real place per country and size class, chosen as the place closest to its class median, so the examples are typical rather than hand-picked.
+For readers who prefer raw numbers to growth rates, Supplementary Figures S12–S14 show the typical place in each size class over the last \~17–20 years. Averaged over the four countries, the median place under 5,000 people lost about 16%, the median place of 5,000–30,000 about 9%, 30,000–100,000 about 5% and 100,000–300,000 about 0%, while places of 300,000 and over grew by about 2%. In Japan the spread runs from −31% for the smallest class to +7% for the largest (2000–2020). Figure S12 shows one real place per country and size class, chosen as the place closest to its class median, so the examples are typical rather than hand-picked.
 
 ### 4.8 Country profiles: what the data show
 
@@ -262,24 +256,24 @@ The four countries share the same direction (bigger is better) but differ in ste
 
 | Measure | Japan | Korea | Italy | Russia |
 | --- | --- | --- | --- | --- |
-| Municipalities in window | 1,682 | 159 | 7,882 | 1,269 |
-| Growth of the sample as a whole, %/yr | −0.14 | −0.24 | −0.23 | +0.46 (urban sample) |
+| Municipalities in window | 1,706 | 160 | 7,878 | 1,255 |
+| Growth of the sample as a whole, %/yr | −0.15 | −0.24 | −0.23 | +0.46 (urban sample) |
 | Share of municipalities shrinking | 83% | 79% | 78% | 67% |
-| Share of residents living in a shrinking municipality | 55% | 74% | 70% | 39% |
-| Median growth, smallest size class, %/yr | −1.86 (1–3k) | −1.66 (3–10k) | −0.96 (<1k) | −2.08 (<1k) |
-| Median growth, 100–300k, %/yr | −0.23 | −0.77 | −0.13 | −0.08 |
-| Median growth, 300k–1M, %/yr | −0.01 | +0.33 | −0.36 | +0.16 |
-| Median growth, over 1M, %/yr | +0.32 | −0.59 | +0.04 (2 cities) | +0.58 |
-| Break-even size (smoothed, absolute) | \~450k | no clean crossing | none grows | \~220k |
-| Size slope, latest window (%/yr per 10× size) | 0.97 | 0.75 | 0.39 | 0.31 |
-| Distance effect (%/yr per 10× farther from a 1M+ city) | −0.38 | −0.98 | −0.68 | −1.03 |
+| Share of residents living in a shrinking municipality | 55% | 73% | 70% | 38% |
+| Median growth, smallest size class, %/yr | −2.13 (1–3k) | −1.66 (3–10k) | −0.96 (<1k) | −2.07 (<1k) |
+| Median growth, 100–300k, %/yr | −0.24 | −0.77 | −0.13 | −0.08 |
+| Median growth, 300k–1M, %/yr | 0.00 | +0.33 | −0.36 | +0.18 |
+| Median growth, over 1M, %/yr | +0.32 | −0.75 | +0.04 (2 cities) | +0.58 |
+| Break-even size (smoothed, absolute) | \~480k | no clean crossing | none grows | \~235k |
+| Size slope, latest window (%/yr per 10× size) | 0.97 | 0.73 | 0.39 | 0.31 |
+| Distance effect (%/yr per 10× farther from a 1M+ city) | −0.35 | −1.34 | −0.68 | −1.03 |
 
 The main differences are as follows.
 
 - **Japan** has the cleanest, steepest staircase and the most stable size slope (about 1%/yr per tenfold size for forty years). Small places shrink fast, and the largest cities grow. Japan is the textbook case of the rule.
-- **Korea** looks most like Japan below 300,000, but its top end is different. The fastest growth is in the 300,000–1 million satellite cities around Seoul, while most of the big metropolitan cities outside the capital region shrink. It also has the highest share of residents living in shrinking places (74%) and the second steepest distance effect.
+- **Korea** looks most like Japan below 300,000, but its top end is different. The fastest growth is in the 300,000–1 million satellite cities around Seoul, while most of the big metropolitan cities outside the capital region shrink. It also has the highest share of residents living in shrinking places (73%) and the second steepest distance effect.
 - **Italy** has the flattest profile. Its smallest comuni shrink only about half as fast as Japan’s smallest places, while its larger places do not grow either. The gradient is steep below about 10,000 people and nearly flat above it. Proximity to Rome or Milan matters more than size.
-- **Russia** has the most extreme ends. Its smallest towns shrink fastest (−2.08%/yr under 1,000 people, a half-life of about 33 years), and its cities over 1 million grow fastest (+0.58%/yr). Its overall size slope is nevertheless the smallest, because distance dominates: towns near Moscow and St Petersburg grow at almost every size, and remote towns shrink at almost every size.
+- **Russia** has the most extreme ends. Its smallest towns shrink fastest (−2.07%/yr under 1,000 people, a half-life of about 33 years), and its cities over 1 million grow fastest (+0.58%/yr). Its overall size slope is nevertheless the smallest, because distance dominates: towns near Moscow and St Petersburg grow at almost every size, and remote towns shrink at almost every size.
 
 Table 2 adds national context for the last twenty years: net international migration, the share of residents born abroad, and fertility. Italy received by far the most net migration relative to its population in 2005–09 (5.7 per 1,000 per year), the same years in which its break-even size fell to a few hundred people (Figure 4A). Its migration rate was lowest in 2015–19 (1.2 per 1,000), the years when no Italian size class grew. Japan has had the lowest migration rate for most of the period and the smallest foreign-born share. Russia’s net migration has been as large as Italy’s on average, but its foreign-born share has fallen since 2005 as older Soviet-era migrants die. Italy’s fertility is close to Japan’s and above Korea’s; Russia’s is the highest of the four.
 
@@ -424,11 +418,9 @@ Each of these advantages feeds on the one before, which is exactly the structure
 
 The straight-line model of Section 3.5 makes the moving threshold easy to understand. If growth is approximately g(P) = a + b log₁₀ P, then the break-even size is
 
-$$
-P^{*} = 10^{-a/b}
-$$
+P\* = 10^(−a/b)
 
-The slope *b* (the size advantage) has been fairly stable, while the intercept *a* falls with national growth. Each fall of one unit in *a/b* multiplies the break-even by ten. In Japan, *b* stayed close to 1 while *a* fell from about −3.9 in 1980–85 to about −5.3 in 2015–20. A drop of about 1.4 in *a* raises the break-even by a factor of about 10^1.4 ≈ 25, which is almost exactly the observed move from 12,000 to 313,000.
+The slope *b* (the size advantage) has been fairly stable, while the intercept *a* falls with national growth. Each fall of one unit in *a/b* multiplies the break-even by ten. In Japan, *b* stayed close to 1 while *a* fell from about −4.0 in 1980–85 to about −5.3 in 2015–20. A drop of about 1.4 in *a* raises the break-even by a factor of about 10^1.4 ≈ 25, which is almost exactly the observed move from 12,000 to 305,000.
 
 This gives a useful rule of thumb. With a size slope near 1%/yr per tenfold increase in size, every additional 0.5 percentage points of national decline raises the break-even roughly threefold. If Japan’s national decline deepens from about −0.15%/yr toward the roughly −0.7%/yr average implied by the official medium projection for 2015–2065 (IPSS 2017), the threshold would move toward a million or more, unless the size advantage itself weakens. The “300k” in the rule’s name is best read as the current reading on a gauge that keeps moving.
 
@@ -497,7 +489,7 @@ The results give no support to counterurbanization in the post-peak regime. Japa
 The results should be read with the following limitations in mind.
 
 1. **Units are not identical across countries.** A Japanese *shi*, a Korean *gun* and an Italian *comune* differ in area and function, and size classes therefore mean slightly different things in each country. Functional urban areas (for example the OECD’s) would be a useful complement.
-2. **Boundary changes.** Japan’s municipal results rely on excluding merger steps; the 1 km grid check supports them but covers only 2000–2020. Korea’s units are stable apart from a few re-designations handled explicitly.
+2. **Boundary changes.** Japan’s 2010–20 mergers are folded onto fixed boundaries, but earlier windows rely on excluding merger steps, and absorbing towns whose merger added less than 4% a year remain in the sample; the 1 km grid check supports the results but covers only 2000–2020. Korea’s units are stable apart from a few re-designations handled explicitly.
 3. **Korea uses registrations, not a census.** Registration can lag actual moves, especially among students and young workers.
 4. **Russia’s small-town data are patchy.** Wikidata census values are incomplete for the smallest places and rural districts are excluded, so Russian results under about 3,000 people are the least certain. The 2021–25 window compares a census with estimates. In addition, Russia’s “national” rate for relative growth is computed from the sample (as for the other countries); because the sample excludes rural districts, it is higher (+0.46%/yr for 2010–21) than the census-based national rate on the same territory (+0.12%/yr) used in Figure 4B. Harmonizing these two choices is a planned revision.
 5. **Thresholds from smoothed curves are sensitive where curves are flat.** Between roughly 300,000 and 1 million, Japan’s post-peak curve runs close to zero, so the exact crossing moves between intervals (390,000 vs 580,000). The robust finding is the shape of the curve, not the third significant figure. Bootstrap intervals use 100 resamples and will be extended.
@@ -569,15 +561,15 @@ These figures support the main text and are kept in the GitHub version for reade
 
 ![S14: typical place by size class, four countries combined](../figures/supplementary/S14_size_class_trajectories_combined.png)
 
-Figure S14. All four countries: the smaller the place, the faster it shrinks. The typical (median) place in each size class, start = 100, averaged across Japan, Korea, Italy and Russia over 17 years. Places under 5k lost about 16%; 5–30k about 9%; 30–100k about 6%; 100–300k about 1%; 300k and over grew about 2%. Census years are linearly interpolated so the countries can share one timeline.
+Figure S14. All four countries: the smaller the place, the faster it shrinks. The typical (median) place in each size class, start = 100, averaged across Japan, Korea, Italy and Russia over 17 years. Places under 5k lost about 16%; 5–30k about 9%; 30–100k about 5%; 100–300k were flat; 300k and over grew about 2%. Census years are linearly interpolated so the countries can share one timeline.
 
 ![S13: typical place by size class in each country](../figures/supplementary/S13_size_class_trajectories_by_country.png)
 
-Figure S13. Each country: the typical place by size class over the last \~20 years. Japan shows the cleanest fan (under 5k −30%, 5–30k −19%, 300k and over +7%, 2000–20). Russia shows the same staircase (−17% to +2%). Korea’s small and mid-size counties fall about 12–13%. Italy’s 2005–25 window includes the 2005–14 immigration boom, so only the under-5k class clearly shrinks (−8%).
+Figure S13. Each country: the typical place by size class over the last \~20 years. Japan shows the cleanest fan (under 5k −31%, 5–30k −20%, 300k and over +7%, 2000–20). Russia shows the same staircase (−18% to +2%). Korea’s small and mid-size counties fall about 12–13%. Italy’s 2005–25 window includes the 2005–14 immigration boom, so only the under-5k class clearly shrinks (−8%).
 
 ![S12: raw population of real example towns by size class](../figures/supplementary/S12_example_towns_raw.png)
 
-Figure S12. Real places, raw population (y-axis from zero). For each country and size class, the single place whose change is closest to its class median, so these are typical rather than hand-picked. Shirakawa (Japan, a village of about 2,000) lost 30% in 20 years while Kawagoe (350,000) grew 7%. Korea has no units under 5k.
+Figure S12. Real places, raw population (y-axis from zero). For each country and size class, the single place whose change is closest to its class median, so these are typical rather than hand-picked. Suttsu (Japan, a town of about 4,000) lost 31% in 20 years while Kawagoe (350,000) grew 7%. Korea has no units under 5k.
 
 ![S2: Japan 1 km mesh settlements vs municipalities](../figures/supplementary/S2_japan_mesh_vs_municipal.png)
 
@@ -585,11 +577,11 @@ Figure S2. Japan: settlements rebuilt from the official 1 km census mesh, so mer
 
 ![S3: LOWESS curves of growth by size, latest decade, all countries](../figures/supplementary/S3_lowess_latest_decade.png)
 
-Figure S3. All countries, smoothed (LOWESS) growth by size for the latest decade; right panel relative to each country’s own national rate. Bootstrap break-evens (absolute): Japan about 450k (334k–670k), Russia about 224k (149k–317k); Italy has no growing size class.
+Figure S3. All countries, smoothed (LOWESS) growth by size for the latest decade; right panel relative to each country’s own national rate. Bootstrap break-evens (absolute): Japan about 480k (379k–606k), Russia about 235k (139k–362k); Italy has no growing size class.
 
 ![S4: implied half-life by size class](../figures/supplementary/S4_half_life_by_size.png)
 
-Figure S4. Implied half-life by size (latest decade): years for the median municipality in each class to halve at its current rate. Japan’s 1k–30k municipalities: about 37–51 years. Blank = median not shrinking.
+Figure S4. Implied half-life by size (latest decade): years for the median municipality in each class to halve at its current rate. Japan’s 1k–30k municipalities: about 32–51 years. Blank = median not shrinking.
 
 ![S5: spread of growth within each size class, four countries](../figures/supplementary/S5_spread_by_size.png)
 
@@ -601,15 +593,15 @@ Figure S6. Long (\~20-year) windows that include pre-peak years. The shapes are 
 
 ![S7: Russia, long-run city size and growth history](../figures/supplementary/S7_russia_history.png)
 
-Figure S7. Russia, towns and cities, census to census 1959–2021. Left: smoothed growth by size for each intercensal period; in 1959–1989 places of nearly every size grew, while after 1989 the curve dropped below zero for all but the largest. Right: the break-even size by census interval rose from about 2,000 people (1979–89) to about 250,000 (2002–10 and 2010–21); in 1989–2002 every size class shrank.
+Figure S7. Russia, towns and cities, census to census 1959–2021. Left: smoothed growth by size for each intercensal period; in 1959–1989 places of nearly every size grew, while after 1989 the curve dropped below zero for all but the largest. Right: the break-even size by census interval rose from about 1,500 people (1979–89) to about 250,000 (2002–10 and 2010–21); in 1989–2002 every size class shrank.
 
 ![S8: Italy rolling-window break-even 2002-2025](../figures/supplementary/S8_italy_rolling.png)
 
-Figure S8. Italy, rolling windows 2002–2025. The absolute break-even rose from about 300 people (2003–08, the immigration boom) to about 5k, 63k, 264k and 892k (2014–19); no size class grows after 2015. The relative break-even stays near 5–10k: Italy’s internal gradient is stable while the national tide fell.
+Figure S8. Italy, rolling windows 2002–2025. The absolute break-even rose from about 300 people (2003–08, the immigration boom) to about 5k (2010–15), 61k (2012–17), 264k (2013–18) and 660k (2014–19); from 2015–20 on, no size class grows. The relative break-even stays near 5–10k: Italy’s internal gradient is stable while the national tide fell.
 
 ![S9: Korea rolling windows 2008-2025](../figures/supplementary/S9_korea_rolling.png)
 
-Figure S9. Korea, rolling five-year windows 2008–2025 (MOIS resident registration). The share of si/gun/gu shrinking rose from 48% (2008–13) to about 76–79% (2018–25) as national growth turned negative.
+Figure S9. Korea, rolling five-year windows 2008–2025 (MOIS resident registration). The share of si/gun/gu shrinking rose from 47% (2008–13) to about 75–78% (2018–25) as national growth (dashed line, right axis) turned negative.
 
 ![S10: Italy size effect by remoteness and region](../figures/supplementary/S10_italy_remoteness_region.png)
 
@@ -727,7 +719,7 @@ Japan Institute for Labour Policy and Training (JIL) (2026). Japan’s declining
 
 Kahneman, D. (2003). Maps of bounded rationality: psychology for behavioral economics. *American Economic Review*, 93(5), 1449–1475.
 
-Kanemoto, Y., and Tokuoka, K. (2002). Proposal for the standards of metropolitan areas of Japan \[in Japanese\]. *Journal of Applied Regional Science*, 7, 1–15. Urban Employment Area definitions for 2015 from CSIS, University of Tokyo. \[Details to be confirmed.\]
+Kanemoto, Y., and Tokuoka, K. (2002). Proposal for the standards of metropolitan areas of Japan \[in Japanese\]. *Journal of Applied Regional Science*, 7, 1–15. Urban Employment Area definitions for 2015: Center for Spatial Information Science, University of Tokyo, https://www.csis.u-tokyo.ac.jp/UEA/
 
 KEIS (Korea Employment Information Service) (2022, 2024). *Regional Industry and Employment* (quarterly), spring 2022 and summer 2024 issues on local extinction risk areas.
 
