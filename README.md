@@ -1,5 +1,7 @@
 # The Rule of 300k
 
+**Read the paper:** [Paper 1, GitHub draft v0.1 (PDF)](paper/Rule_of_300k_paper1_GitHub_draft_v0.1.pdf) · all versions in [`paper/`](paper/)
+
 Town and city size versus population growth in four countries that are already shrinking: **Japan, South Korea, Italy and Russia**.
 
 **Main finding (preliminary).** After each country's population peak, municipalities under ~100k shrink in all four countries, and the median place keeps losing ground relative to its own country up to roughly 300k. Above ~300k, places are on average at break-even or growing. The smaller the place, the faster it shrinks: a stable "Matthew effect" (Gibrat's law fails in every country and period). The break-even size is not fixed. It rises as national growth falls (Japan: ~10k in the early 1980s, ~100k in 2005–10, ~400–600k in 2010–20). The break-even size tracks national growth closely (Spearman ρ = −0.79 across 50 country-windows; in Italy since 2015 and Korea since 2019 no size class grows). For a given size, places farther from a 1M+ city grow more slowly in all four countries.
